@@ -1,4 +1,4 @@
-## Updated on 2026.11.29
+## Updated on 2026.11.30
 <details>
   <summary>Table of Contents</summary>
   <ol>
@@ -13,6 +13,16 @@
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-11-27**|**Beyond Link Quality: Congestion-Aware Sequential Offloading of Robot VLM Inference over Private 5G**|Hyeju Shin et.al.|[2611.37337v1](http://arxiv.org/abs/2611.37337v1)|null|
+|**2026-11-27**|**Zero to Hero: 6DoF Pose Estimation Through Cross-Domain Hard Ensemble Distillation**|Naser Al-Obeidat et.al.|[2611.37182v1](http://arxiv.org/abs/2611.37182v1)|null|
+|**2026-11-27**|**TouchAtlas: World-Registered Tactile Maps with a Wearable Glove**|Gongbo Yang et.al.|[2611.37083v1](http://arxiv.org/abs/2611.37083v1)|null|
+|**2026-11-26**|**Tool Pose Estimation and Tracking Needs a Helping Hand**|Kuan Wei Huang et.al.|[2611.36594v1](http://arxiv.org/abs/2611.36594v1)|null|
+|**2026-11-26**|**HiT: Human Inertial Transformer**|Jiawei Zhang et.al.|[2611.36562v1](http://arxiv.org/abs/2611.36562v1)|null|
+|**2026-11-26**|**LiteCalib: Fast, Model-Agnostic Single-View Camera Calibration**|Viktor Kocur et.al.|[2611.36291v1](http://arxiv.org/abs/2611.36291v1)|null|
+|**2026-11-26**|**Deep Dive into Identity and Cloth-Aware Modeling: Review of Techniques and Datasets for 2D-to-3D Human Reconstruction**|Gulraiz Khan et.al.|[2611.35962v1](http://arxiv.org/abs/2611.35962v1)|null|
+|**2026-11-26**|**SLUSH: Spatially Consistent 3D Lung Shape Reconstruction from Unaligned 2D Clinical X-Ray**|Martin Rath et.al.|[2611.35961v1](http://arxiv.org/abs/2611.35961v1)|null|
+|**2026-11-26**|**A 360 Vision Dataset for Two-Wheeler-Centric Autonomous Driving in Mixed Traffic**|Aditya Akhouri et.al.|[2611.35802v1](http://arxiv.org/abs/2611.35802v1)|null|
+|**2026-11-26**|**SplatTether: Tightly Coupled Visual-Inertial Localization with 3D Gaussian Splatting Maps via Learned Correspondence Uncertainty**|Taisei Ando et.al.|[2611.35452v1](http://arxiv.org/abs/2611.35452v1)|null|
 |**2026-11-25**|**MUSE: Multi-Task Uncertainty-Aware Self-Supervised Encoder for mmWave ISAC**|Nabeel Nisar Bhat et.al.|[2611.34122v1](http://arxiv.org/abs/2611.34122v1)|null|
 |**2026-11-25**|**Revisiting Monocular In-Hand Object Scanning: Dataset, Pose Estimation, and Surface Reconstruction**|Di Wu et.al.|[2611.33824v1](http://arxiv.org/abs/2611.33824v1)|null|
 |**2026-11-25**|**DualCast: Dual-Image Conditioned Diffusion Transformers for Digital Human E-Commerce Video Generation**|Lifan Jiang et.al.|[2611.33734v1](http://arxiv.org/abs/2611.33734v1)|null|
@@ -3505,12 +3515,13 @@
 |**2022-12-11**|**Context-aware 6D Pose Estimation of Known Objects using RGB-D data**|Ankit Kumar et.al.|[2212.05560v1](http://arxiv.org/abs/2212.05560v1)|null|
 |**2023-01-30**|**Category-Level 6D Object Pose Estimation with Flexible Vector-Based Rotation Representation**|Wei Chen et.al.|[2212.04632v2](http://arxiv.org/abs/2212.04632v2)|null|
 
-<p align=right>(<a href=#Updated-on-20261129>back to top</a>)</p>
+<p align=right>(<a href=#Updated-on-20261130>back to top</a>)</p>
 
 ## Point Cloud Registration
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-11-27**|**Structure-Constrained Optimal Transport for Pulmonary Vessel Point Cloud Registration in Longitudinal Chest CT**|Chou Mo et.al.|[2611.37901v1](http://arxiv.org/abs/2611.37901v1)|null|
 |**2026-11-21**|**PointNeXt Adapter Improved Model for BIM Component Defect Association under Construction Images and Design Model Attributes**|Na Yu et.al.|[2611.28820v1](http://arxiv.org/abs/2611.28820v1)|null|
 |**2026-11-19**|**I See You: Initial Multi-Robot LiDAR Registration with Mutual-Observation Checks**|Jonathan Lichtenfeld et.al.|[2611.26276v1](http://arxiv.org/abs/2611.26276v1)|null|
 |**2026-11-19**|**Reference-Twist-Based Velocity-Domain Spatiotemporal Calibration for mmWave Radar, Event Camera, and IMU**|Zhenghao Zou et.al.|[2611.26083v1](http://arxiv.org/abs/2611.26083v1)|null|
@@ -3890,7 +3901,7 @@
 |**2023-02-25**|**Accurate Gaussian Process Distance Fields with applications to Echolocation and Mapping**|Cedric Le Gentil et.al.|[2302.13005v1](http://arxiv.org/abs/2302.13005v1)|null|
 |**2023-02-14**|**Point Cloud Registration for LiDAR and Photogrammetric Data: a Critical Synthesis and Performance Analysis on Classic and Deep Learning Algorithms**|Ningli Xu et.al.|[2302.07184v1](http://arxiv.org/abs/2302.07184v1)|**[link](https://github.com/gdaosu/awesome-pointcloudregistration)**|
 
-<p align=right>(<a href=#Updated-on-20261129>back to top</a>)</p>
+<p align=right>(<a href=#Updated-on-20261130>back to top</a>)</p>
 
 ## Point Cloud Segmentation
 
@@ -4179,12 +4190,22 @@
 |**2023-06-02**|**Transformer-Based Visual Segmentation: A Survey**|Xiangtai Li et.al.|[2304.09854v2](http://arxiv.org/abs/2304.09854v2)|**[link](https://github.com/lxtgh/awesome-segmentation-with-transformer)**|
 |**2023-04-11**|**Feature-assisted interactive geometry reconstruction in 3D point clouds using incremental region growing**|Attila Szabo et.al.|[2304.05109v1](http://arxiv.org/abs/2304.05109v1)|null|
 
-<p align=right>(<a href=#Updated-on-20261129>back to top</a>)</p>
+<p align=right>(<a href=#Updated-on-20261130>back to top</a>)</p>
 
 ## Zero-shot
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-11-27**|**Localization Is Sufficient for GPS-Denied Aerial Navigation**|Rukai Gao et.al.|[2611.37888v1](http://arxiv.org/abs/2611.37888v1)|null|
+|**2026-11-27**|**Semantic Sound Separation with Latent Mixture Invariant Training**|Dimitrios Bralios et.al.|[2611.37874v1](http://arxiv.org/abs/2611.37874v1)|null|
+|**2026-11-27**|**ViFCLIP: Video-text Representation Learning with Fine-grained Video-text Alignment**|Hamza Farach et.al.|[2611.37688v1](http://arxiv.org/abs/2611.37688v1)|null|
+|**2026-11-27**|**Structuring Robotic Harnesses Through Adversarial and Collaborative Play**|Hanjun Yoo et.al.|[2611.37676v1](http://arxiv.org/abs/2611.37676v1)|null|
+|**2026-11-27**|**A Comparative Reproducibility Study of Jev and Leading Reranking Models**|Sajad Ebrahimi et.al.|[2611.37664v1](http://arxiv.org/abs/2611.37664v1)|null|
+|**2026-11-27**|**Coding Agents Are Zero-Shot Coordinators**|Shashank Reddy Chirra et.al.|[2611.37528v1](http://arxiv.org/abs/2611.37528v1)|null|
+|**2026-11-27**|**INFCLIP: Unified Data Valuation for CLIP Pretraining via Influence-Inspired Scoring**|Nohyun Ki et.al.|[2611.37323v1](http://arxiv.org/abs/2611.37323v1)|null|
+|**2026-11-27**|**Scene-Graph Steering for Video Diffusion Models**|Leonardo Stoppani et.al.|[2611.37241v1](http://arxiv.org/abs/2611.37241v1)|null|
+|**2026-11-27**|**PRFT: Prefix Rejection Fine-Tuning for Multimodal Reasoning Distillation**|Binjie Zhang et.al.|[2611.37223v1](http://arxiv.org/abs/2611.37223v1)|null|
+|**2026-11-27**|**Zero to Hero: 6DoF Pose Estimation Through Cross-Domain Hard Ensemble Distillation**|Naser Al-Obeidat et.al.|[2611.37182v1](http://arxiv.org/abs/2611.37182v1)|null|
 |**2026-11-25**|**DexLink: Synthesizing Dexterous Behaviors from Chained Hand-object Poses**|Meenal Parakh et.al.|[2611.34936v1](http://arxiv.org/abs/2611.34936v1)|null|
 |**2026-11-25**|**SOLVE: Sparse, Ordered Keyposes Make LLM Agents Versatile and Efficient Robot Manipulator**|Xiang Li et.al.|[2611.34750v1](http://arxiv.org/abs/2611.34750v1)|null|
 |**2026-11-25**|**From Shared Patterns to Individual Evidence: Two-Stage Reasoning for Emerging Entities in Temporal Knowledge Graphs**|Jinchuan Zhang et.al.|[2611.34708v1](http://arxiv.org/abs/2611.34708v1)|null|
@@ -12830,5 +12851,5 @@
 |**2023-07-03**|**Segment Anything Meets Point Tracking**|Frano Rajič et.al.|[2307.01197v1](http://arxiv.org/abs/2307.01197v1)|**[link](https://github.com/syscv/sam-pt)**|
 |**2023-07-03**|**Iterative Zero-Shot LLM Prompting for Knowledge Graph Construction**|Salvatore Carta et.al.|[2307.01128v1](http://arxiv.org/abs/2307.01128v1)|null|
 
-<p align=right>(<a href=#Updated-on-20261129>back to top</a>)</p>
+<p align=right>(<a href=#Updated-on-20261130>back to top</a>)</p>
 

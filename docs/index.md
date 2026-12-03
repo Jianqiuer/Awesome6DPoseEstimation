@@ -2,11 +2,21 @@
 layout: default
 ---
 
-## Updated on 2026.12.01
+## Updated on 2026.12.03
 ## 6D Pose
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-02**|**VIStream: Visual-Inertial Fusion with Streaming 3D Model for Robust Tracking and Dense Reconstruction**|Yuantai Zhang et.al.|[2612.04142v1](http://arxiv.org/abs/2612.04142v1)|null|
+|**2026-12-02**|**ICCF: Learning In Context Consistent Features via Discriminative Objective**|Bartosz Świrta et.al.|[2612.03826v1](http://arxiv.org/abs/2612.03826v1)|null|
+|**2026-12-01**|**Feature Suppression for Black-Box Vanishing Adversarial Attack in Object Detection**|Alexis Winter et.al.|[2612.02148v1](http://arxiv.org/abs/2612.02148v1)|null|
+|**2026-12-01**|**Benchmarking Corruption Robustness for Feed-forward 3D Reconstruction Models**|Zhiheng Zhang et.al.|[2612.02105v1](http://arxiv.org/abs/2612.02105v1)|null|
+|**2026-12-01**|**USGLoc: Uncertainty-Aware Visual Localization via 3D Evidential Semantic Gaussian Splatting**|Thanh Nguyen Canh et.al.|[2612.01170v1](http://arxiv.org/abs/2612.01170v1)|null|
+|**2026-11-30**|**LP-LIL: Tightly-Coupled LiDAR-Inertial Localization on Prior Maps with Landmark-Pair Global Relocalization**|Xiaoji Niu et.al.|[2611.41363v1](http://arxiv.org/abs/2611.41363v1)|null|
+|**2026-11-30**|**CATCH: Contact-Aware Trajectory Diffusion for Coupled Hand-Object Reconstruction from Egocentric Video**|Sangjun Noh et.al.|[2611.40662v1](http://arxiv.org/abs/2611.40662v1)|null|
+|**2026-11-29**|**Trac3R: Pose-Grounded 3D Object Generative Reconstruction via Point Tracing**|Minghan Zhu et.al.|[2611.39800v1](http://arxiv.org/abs/2611.39800v1)|null|
+|**2026-11-29**|**Pose Estimation for Peg Insertion from Proprioceptive and Haptic Feedback via Learned Contact-Conditional Measurement Models**|Zongyao Yi et.al.|[2611.39633v1](http://arxiv.org/abs/2611.39633v1)|null|
+|**2026-11-28**|**Keystone: Proper Refinement Matters More Than Accurate SfM Initialization**|Sithu Aung et.al.|[2611.39121v1](http://arxiv.org/abs/2611.39121v1)|null|
 |**2026-11-27**|**Beyond Link Quality: Congestion-Aware Sequential Offloading of Robot VLM Inference over Private 5G**|Hyeju Shin et.al.|[2611.37337v1](http://arxiv.org/abs/2611.37337v1)|null|
 |**2026-11-27**|**Zero to Hero: 6DoF Pose Estimation Through Cross-Domain Hard Ensemble Distillation**|Naser Al-Obeidat et.al.|[2611.37182v1](http://arxiv.org/abs/2611.37182v1)|null|
 |**2026-11-27**|**TouchAtlas: World-Registered Tactile Maps with a Wearable Glove**|Gongbo Yang et.al.|[2611.37083v1](http://arxiv.org/abs/2611.37083v1)|null|
@@ -3513,6 +3523,7 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-02**|**Inverse Density Weighting for Degeneracy-Robust Point Cloud Registration in Information Imbalance Scenarios**|Zhichao Gou et.al.|[2612.03804v1](http://arxiv.org/abs/2612.03804v1)|null|
 |**2026-11-27**|**Structure-Constrained Optimal Transport for Pulmonary Vessel Point Cloud Registration in Longitudinal Chest CT**|Chou Mo et.al.|[2611.37901v1](http://arxiv.org/abs/2611.37901v1)|null|
 |**2026-11-21**|**PointNeXt Adapter Improved Model for BIM Component Defect Association under Construction Images and Design Model Attributes**|Na Yu et.al.|[2611.28820v1](http://arxiv.org/abs/2611.28820v1)|null|
 |**2026-11-19**|**I See You: Initial Multi-Robot LiDAR Registration with Mutual-Observation Checks**|Jonathan Lichtenfeld et.al.|[2611.26276v1](http://arxiv.org/abs/2611.26276v1)|null|
@@ -4184,6 +4195,16 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-02**|**TTT-Drive: Test-Time Scene Memory for Feed-Forward Dynamic Urban Reconstruction**|Duochao Shi et.al.|[2612.04347v1](http://arxiv.org/abs/2612.04347v1)|null|
+|**2026-12-02**|**SpatialDarwin: Harness Evolution for Spatial Reasoning**|Shwetha Ram et.al.|[2612.04338v1](http://arxiv.org/abs/2612.04338v1)|null|
+|**2026-12-02**|**Permuted Evolutionary Tuning Improves Protein Language Modeling for Variant Effect Prediction**|Saar Shoer et.al.|[2612.04304v1](http://arxiv.org/abs/2612.04304v1)|null|
+|**2026-12-02**|**Superlog Photon 1.0: Matching Frontier LLM Accuracy in Log Anomaly Detection at 65,000x Lower Latency on CPU**|Arseniy Shishaev et.al.|[2612.04258v1](http://arxiv.org/abs/2612.04258v1)|null|
+|**2026-12-02**|**A Unified Framework for Open-Set Bengali Handwriting Analysis: Writer Verification, Retrieval, Clustering, and Sequential Multi-Writer Segmentation**|Arfatul Islam Asif et.al.|[2612.04190v1](http://arxiv.org/abs/2612.04190v1)|null|
+|**2026-12-02**|**Retrieval, not pretraining: Zo-1 sets the state of the art in single-cell perturbation prediction**|Danai Brilli et.al.|[2612.04139v1](http://arxiv.org/abs/2612.04139v1)|null|
+|**2026-12-02**|**From Symbols to Scenes: Navigation Policy Transfer Across Extreme Visual Gaps**|Lingyu Zhang et.al.|[2612.04066v1](http://arxiv.org/abs/2612.04066v1)|null|
+|**2026-12-02**|**Data-Usage Protocols in Industrial Anomaly Detection: A Critical Review of Comparison Boundaries and Deployment Requirements**|Jinshan Zhang et.al.|[2612.03819v1](http://arxiv.org/abs/2612.03819v1)|null|
+|**2026-12-02**|**Guard: Robust Detection of Hardcoded Secrets in Ansible Playbooks**|Matteo Grella et.al.|[2612.03789v1](http://arxiv.org/abs/2612.03789v1)|null|
+|**2026-12-02**|**Beyond Correspondence: Cross-View Robot State Geometric Similarity from VGGT- $Ω$**|Tsun-Yi Yang et.al.|[2612.03699v1](http://arxiv.org/abs/2612.03699v1)|null|
 |**2026-11-27**|**Localization Is Sufficient for GPS-Denied Aerial Navigation**|Rukai Gao et.al.|[2611.37888v1](http://arxiv.org/abs/2611.37888v1)|null|
 |**2026-11-27**|**Semantic Sound Separation with Latent Mixture Invariant Training**|Dimitrios Bralios et.al.|[2611.37874v1](http://arxiv.org/abs/2611.37874v1)|null|
 |**2026-11-27**|**ViFCLIP: Video-text Representation Learning with Fine-grained Video-text Alignment**|Hamza Farach et.al.|[2611.37688v1](http://arxiv.org/abs/2611.37688v1)|null|

@@ -2,11 +2,19 @@
 layout: default
 ---
 
-## Updated on 2026.12.03
+## Updated on 2026.12.05
 ## 6D Pose
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-03**|**Agentic Geometric Perception**|Seokju Cho et.al.|[2612.06322v1](http://arxiv.org/abs/2612.06322v1)|null|
+|**2026-12-03**|**EvEgoIMU: Event-based Egocentric-Inertial 3D Human Motion Capture**|Wataru Ikeda et.al.|[2612.06320v1](http://arxiv.org/abs/2612.06320v1)|null|
+|**2026-12-03**|**CADRoom3D: One Image, Shared Geometry, Structured Rooms**|Can Gümeli et.al.|[2612.06233v1](http://arxiv.org/abs/2612.06233v1)|null|
+|**2026-12-03**|**X-Net: Generative Dense Correspondences for Ambiguity-Aware 6D Object Pose Distributions**|Sebastian Jung et.al.|[2612.05910v1](http://arxiv.org/abs/2612.05910v1)|null|
+|**2026-12-03**|**Video Representation and Temporal Modeling for Shoplifting Detection in Retail Environments**|Simone Ricci et.al.|[2612.05594v1](http://arxiv.org/abs/2612.05594v1)|null|
+|**2026-12-03**|**WBench-Long: Benchmarking Interactive World Models from Minute to Hour**|Kaining Ying et.al.|[2612.05396v1](http://arxiv.org/abs/2612.05396v1)|null|
+|**2026-12-03**|**Trustworthy and Efficient Map-Free LiDAR Localization via Scan-Pose Alignment and Flow-Matching**|Haoze Chang et.al.|[2612.05240v1](http://arxiv.org/abs/2612.05240v1)|null|
+|**2026-12-02**|**Teaching Robots to Grasp Unknown Objects using Foundation Models and Quality-Diversity Algorithms**|Alessandro Tarsi et.al.|[2612.04702v1](http://arxiv.org/abs/2612.04702v1)|null|
 |**2026-12-02**|**VIStream: Visual-Inertial Fusion with Streaming 3D Model for Robust Tracking and Dense Reconstruction**|Yuantai Zhang et.al.|[2612.04142v1](http://arxiv.org/abs/2612.04142v1)|null|
 |**2026-12-02**|**ICCF: Learning In Context Consistent Features via Discriminative Objective**|Bartosz Świrta et.al.|[2612.03826v1](http://arxiv.org/abs/2612.03826v1)|null|
 |**2026-12-01**|**Feature Suppression for Black-Box Vanishing Adversarial Attack in Object Detection**|Alexis Winter et.al.|[2612.02148v1](http://arxiv.org/abs/2612.02148v1)|null|
@@ -4195,6 +4203,16 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-03**|**Sphere Encoders for One-Step Text-to-Image Generation**|Ruchit Rawal et.al.|[2612.06311v1](http://arxiv.org/abs/2612.06311v1)|null|
+|**2026-12-03**|**DexNDF: Object-Aware Geometric Dexterous Hand Priors**|Zuhao Liu et.al.|[2612.06306v1](http://arxiv.org/abs/2612.06306v1)|null|
+|**2026-12-03**|**RoboLINE: Learning Interaction-Aware Navigation from Egocentric Human Videos**|Mingfei Chen et.al.|[2612.06297v1](http://arxiv.org/abs/2612.06297v1)|null|
+|**2026-12-03**|**Agentic Data Curation: Coding Agents Can Train Policies to Privileged-Code Success Rates**|Xinyue Zhu et.al.|[2612.06252v1](http://arxiv.org/abs/2612.06252v1)|null|
+|**2026-12-03**|**CADRoom3D: One Image, Shared Geometry, Structured Rooms**|Can Gümeli et.al.|[2612.06233v1](http://arxiv.org/abs/2612.06233v1)|null|
+|**2026-12-03**|**Toccata: Scaling Dexterous Hand-Object Tracking with Physics Simulation Gradients**|Tianhao Zang et.al.|[2612.06199v1](http://arxiv.org/abs/2612.06199v1)|null|
+|**2026-12-03**|**SageVLA-A2: Zero-Shot Instruction Following with Unified Autoregressive Reasoning**|Haoxiang Ma et.al.|[2612.06090v1](http://arxiv.org/abs/2612.06090v1)|null|
+|**2026-12-03**|**EVA-Reason: Learning Adaptive Evidence Acquisition for Neuroimaging Reasoning**|Mohammad H. Abbasi et.al.|[2612.06066v1](http://arxiv.org/abs/2612.06066v1)|null|
+|**2026-12-03**|**CAMP: Selection-Free Test-Time Out-of-Distribution Detection with Vision-Language Models**|Hyunwoo Park et.al.|[2612.06022v1](http://arxiv.org/abs/2612.06022v1)|null|
+|**2026-12-03**|**Fast-RUA: Post-Training a Real-Time Robot-Use Agent**|Yanjiang Guo et.al.|[2612.06021v1](http://arxiv.org/abs/2612.06021v1)|null|
 |**2026-12-02**|**TTT-Drive: Test-Time Scene Memory for Feed-Forward Dynamic Urban Reconstruction**|Duochao Shi et.al.|[2612.04347v1](http://arxiv.org/abs/2612.04347v1)|null|
 |**2026-12-02**|**SpatialDarwin: Harness Evolution for Spatial Reasoning**|Shwetha Ram et.al.|[2612.04338v1](http://arxiv.org/abs/2612.04338v1)|null|
 |**2026-12-02**|**Permuted Evolutionary Tuning Improves Protein Language Modeling for Variant Effect Prediction**|Saar Shoer et.al.|[2612.04304v1](http://arxiv.org/abs/2612.04304v1)|null|

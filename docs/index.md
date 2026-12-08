@@ -7,7 +7,15 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
-|**2026-12-04**|**Re-Aim: Correcting Trajectory Drift in Frozen Video World Models**|Alican Karaomer et.al.|[2612.07976v1](http://arxiv.org/abs/2612.07976v1)|null|
+|**2026-12-07**|**From Words to Rows: Prompt-Conditioned Real-Time Semantic Mapping for Agricultural Robots**|Travimadox Webb et.al.|[2612.11650v1](http://arxiv.org/abs/2612.11650v1)|null|
+|**2026-12-07**|**RGB SLAM with Deep Flow Priors and Per-Pixel Planar Gaussian Representations**|Pengchong Hu et.al.|[2612.11255v1](http://arxiv.org/abs/2612.11255v1)|null|
+|**2026-12-07**|**PRISM: Prompt-Queried Rotation-Equivariant Representations for Outdoor Point Cloud Registration under Large Rotations**|Guohao Peng et.al.|[2612.11085v1](http://arxiv.org/abs/2612.11085v1)|null|
+|**2026-12-07**|**A Contact-Force-Informed Benchmark for Manipulation Relationship Detection in Cluttered Tabletop Scenes**|Yucen Peng et.al.|[2612.10335v1](http://arxiv.org/abs/2612.10335v1)|null|
+|**2026-12-07**|**Temporally Enhanced Global 3D Human Pose Estimation from Radar Point Clouds**|Dohee Cho et.al.|[2612.10279v1](http://arxiv.org/abs/2612.10279v1)|null|
+|**2026-12-07**|**Keep the Geometry, Update the Certificate: Recoverable Free-Space Mapping under Relative Pose Uncertainty**|Lingpeng Chen et.al.|[2612.10264v1](http://arxiv.org/abs/2612.10264v1)|null|
+|**2026-12-05**|**LIVIO: A High-Precision Lidar-Visual-Inertial Odometry via Filtering and Optimization**|Bo Dong et.al.|[2612.08793v1](http://arxiv.org/abs/2612.08793v1)|null|
+|**2026-12-05**|**EMG-Robust: A Lightweight Stress-Testing Toolkit for EMG-Based Human-Robot Interfaces**|Shahriar M. Sakib et.al.|[2612.08524v1](http://arxiv.org/abs/2612.08524v1)|null|
+|**2026-12-07**|**Re-Aim: Correcting Trajectory Drift in Frozen Video World Models**|Alican Karaomer et.al.|[2612.07976v2](http://arxiv.org/abs/2612.07976v2)|null|
 |**2026-12-04**|**FruitPoseFormer: Multi-Instance Fruit Pose Estimation with Support-Conditioned Spatial Readout**|Al Bashir et.al.|[2612.07931v1](http://arxiv.org/abs/2612.07931v1)|null|
 |**2026-12-04**|**One Parametric CAD for a Whole Part Family: Training-Free Joint 6D Pose and Continuous Dimension Estimation from RGB-D for Industrial Sorting and Depalletizing**|Jinpeng Han et.al.|[2612.07733v1](http://arxiv.org/abs/2612.07733v1)|null|
 |**2026-12-04**|**MT-HOI: An Egocentric Motion-Tactile Benchmark for Hand-Object Interaction**|Weijin Lv et.al.|[2612.07365v1](http://arxiv.org/abs/2612.07365v1)|null|
@@ -3540,6 +3548,7 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-07**|**PRISM: Prompt-Queried Rotation-Equivariant Representations for Outdoor Point Cloud Registration under Large Rotations**|Guohao Peng et.al.|[2612.11085v1](http://arxiv.org/abs/2612.11085v1)|null|
 |**2026-12-02**|**Inverse Density Weighting for Degeneracy-Robust Point Cloud Registration in Information Imbalance Scenarios**|Zhichao Gou et.al.|[2612.03804v1](http://arxiv.org/abs/2612.03804v1)|null|
 |**2026-11-27**|**Structure-Constrained Optimal Transport for Pulmonary Vessel Point Cloud Registration in Longitudinal Chest CT**|Chou Mo et.al.|[2611.37901v1](http://arxiv.org/abs/2611.37901v1)|null|
 |**2026-11-21**|**PointNeXt Adapter Improved Model for BIM Component Defect Association under Construction Images and Design Model Attributes**|Na Yu et.al.|[2611.28820v1](http://arxiv.org/abs/2611.28820v1)|null|
@@ -4212,6 +4221,16 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-07**|**WorldGround3D: Any-Prompt Monocular 3D Grounding in the Wild**|Shihao Wang et.al.|[2612.11709v1](http://arxiv.org/abs/2612.11709v1)|null|
+|**2026-12-07**|**Outcome-Gated Reread Credit: Zero-Hyperparameter Token-Level Credit Assignment for Grounded RLVR**|Jinyuan Zhang et.al.|[2612.11646v1](http://arxiv.org/abs/2612.11646v1)|null|
+|**2026-12-07**|**Video Forensic Self-Descriptions: Leveraging Temporally Distributed Forensic Microstructures for Zero-Shot Detection of AI-Generated Videos**|Aref Azizpour et.al.|[2612.11557v1](http://arxiv.org/abs/2612.11557v1)|null|
+|**2026-12-07**|**Humanoid World: A Comprehensive Benchmark for Humanoid Loco-Manipulation from Simulation to the Real World**|Kuangji Zuo et.al.|[2612.11498v1](http://arxiv.org/abs/2612.11498v1)|null|
+|**2026-12-07**|**SafeGrad: A Severity-Graded Benchmark for Safety Evaluation, Defense, and Attack of Text-to-Image Models**|Duc Minh Vo et.al.|[2612.11292v1](http://arxiv.org/abs/2612.11292v1)|null|
+|**2026-12-07**|**MedGRES: Generalized Referring Expression Segmentation of Anatomy in CT and MRI**|Chiara Albisani et.al.|[2612.11265v1](http://arxiv.org/abs/2612.11265v1)|null|
+|**2026-12-07**|**OSG: Training-Free Objectness, Semantics, and Geometry Fusion for Zero-Shot Referring Expression Comprehension**|Lin Zhu et.al.|[2612.11259v1](http://arxiv.org/abs/2612.11259v1)|null|
+|**2026-12-07**|**Peekaboo: Visibility-Adaptive World-Action Models for Occlusion-Robust UAV Tracking**|Zile Guo et.al.|[2612.11224v1](http://arxiv.org/abs/2612.11224v1)|null|
+|**2026-12-07**|**C3-LoRM: Unified Multi-Skill Locomotion Control for Wheel-Legged Robots via Contrastive Command-Conditioned Low-Rank Modulation**|Xing He et.al.|[2612.11178v1](http://arxiv.org/abs/2612.11178v1)|null|
+|**2026-12-07**|**OmniDeBERTa: Replacing Modality Towers with One Efficient Encoder that Embeds, Decides and Writes across Text, Images and Speech**|Mykhailo Shtopko et.al.|[2612.11176v1](http://arxiv.org/abs/2612.11176v1)|null|
 |**2026-12-04**|**UnderPar: A Budget-Capped LLM Agent Harness for Lean Proof Optimization**|Xinyu Guo et.al.|[2612.07926v1](http://arxiv.org/abs/2612.07926v1)|null|
 |**2026-12-04**|**Hit or Miss? Synthetic In-Context Demonstrations for Spatial Reasoning in Vision-Language Models**|Davide Fiorentini et.al.|[2612.07901v1](http://arxiv.org/abs/2612.07901v1)|null|
 |**2026-12-04**|**General-purpose language models predict variant effects across molecular systems**|Yanjie Huang et.al.|[2612.07874v1](http://arxiv.org/abs/2612.07874v1)|null|

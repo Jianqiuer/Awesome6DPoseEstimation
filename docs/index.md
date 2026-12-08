@@ -2,11 +2,20 @@
 layout: default
 ---
 
-## Updated on 2026.12.07
+## Updated on 2026.12.08
 ## 6D Pose
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-04**|**Re-Aim: Correcting Trajectory Drift in Frozen Video World Models**|Alican Karaomer et.al.|[2612.07976v1](http://arxiv.org/abs/2612.07976v1)|null|
+|**2026-12-04**|**FruitPoseFormer: Multi-Instance Fruit Pose Estimation with Support-Conditioned Spatial Readout**|Al Bashir et.al.|[2612.07931v1](http://arxiv.org/abs/2612.07931v1)|null|
+|**2026-12-04**|**One Parametric CAD for a Whole Part Family: Training-Free Joint 6D Pose and Continuous Dimension Estimation from RGB-D for Industrial Sorting and Depalletizing**|Jinpeng Han et.al.|[2612.07733v1](http://arxiv.org/abs/2612.07733v1)|null|
+|**2026-12-04**|**MT-HOI: An Egocentric Motion-Tactile Benchmark for Hand-Object Interaction**|Weijin Lv et.al.|[2612.07365v1](http://arxiv.org/abs/2612.07365v1)|null|
+|**2026-12-04**|**Launch Adapter Ring Detection and Pose Estimation for Robotic Grasping of In-Orbit Targets**|Kirimamuni Supuni Kaveendya et.al.|[2612.07356v1](http://arxiv.org/abs/2612.07356v1)|null|
+|**2026-12-04**|**PRG-GDRNet: Physics- and Reliability-Guided Monocular Spacecraft 6D Pose Estimation across Hardware-in-the-Loop Domain Gaps**|Zongwu Xie et.al.|[2612.07141v1](http://arxiv.org/abs/2612.07141v1)|null|
+|**2026-12-04**|**LiV3R: Unified Feed-Forward Transformer for Universal Registration Across LiDAR and Vision**|Toyozo Shimada et.al.|[2612.07129v1](http://arxiv.org/abs/2612.07129v1)|null|
+|**2026-12-04**|**AnyAmber++: Diffusion Filtering with Recurrent Conditioning for Versatile Anonymous Bearing and Range based Localization**|Si Wang et.al.|[2612.06974v1](http://arxiv.org/abs/2612.06974v1)|null|
+|**2026-12-04**|**Group-regularized Adaptive Structured Pruning**|Leandro Palma et.al.|[2612.06744v1](http://arxiv.org/abs/2612.06744v1)|null|
 |**2026-12-03**|**Agentic Geometric Perception**|Seokju Cho et.al.|[2612.06322v1](http://arxiv.org/abs/2612.06322v1)|null|
 |**2026-12-03**|**EvEgoIMU: Event-based Egocentric-Inertial 3D Human Motion Capture**|Wataru Ikeda et.al.|[2612.06320v1](http://arxiv.org/abs/2612.06320v1)|null|
 |**2026-12-03**|**CADRoom3D: One Image, Shared Geometry, Structured Rooms**|Can Gümeli et.al.|[2612.06233v1](http://arxiv.org/abs/2612.06233v1)|null|
@@ -4203,6 +4212,16 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-04**|**UnderPar: A Budget-Capped LLM Agent Harness for Lean Proof Optimization**|Xinyu Guo et.al.|[2612.07926v1](http://arxiv.org/abs/2612.07926v1)|null|
+|**2026-12-04**|**Hit or Miss? Synthetic In-Context Demonstrations for Spatial Reasoning in Vision-Language Models**|Davide Fiorentini et.al.|[2612.07901v1](http://arxiv.org/abs/2612.07901v1)|null|
+|**2026-12-04**|**General-purpose language models predict variant effects across molecular systems**|Yanjie Huang et.al.|[2612.07874v1](http://arxiv.org/abs/2612.07874v1)|null|
+|**2026-12-04**|**GeoStitch: One Geometry to Stitch Them All**|Yihua Li et.al.|[2612.07843v1](http://arxiv.org/abs/2612.07843v1)|null|
+|**2026-12-04**|**VoXtream3: Efficient Streaming Multilingual TTS**|Nikita Torgashov et.al.|[2612.07804v1](http://arxiv.org/abs/2612.07804v1)|null|
+|**2026-12-04**|**EMG: Towards Expressive and Open-World Multimodal Scene Graph Generation**|Xuanming Cui et.al.|[2612.07782v1](http://arxiv.org/abs/2612.07782v1)|null|
+|**2026-12-04**|**Where Did the Stability-Plasticity Dilemma Go? Rethinking Continual CLIP Benchmarks**|Yasser Benigmim et.al.|[2612.07648v1](http://arxiv.org/abs/2612.07648v1)|null|
+|**2026-12-04**|**Where Displacement Evidence Survives: Photon-Limited Alignment in Few-Bit Quanta Video Restoration**|Samuel Shi Jie Then et.al.|[2612.07646v1](http://arxiv.org/abs/2612.07646v1)|null|
+|**2026-12-04**|**How Much Usable Scientific Knowledge Do Zero-Shot LLMs Bring? A Controlled Evaluation Protocol Applied to Tropical Cyclones**|Xiaoning Yu et.al.|[2612.07644v1](http://arxiv.org/abs/2612.07644v1)|null|
+|**2026-12-04**|**Out of Book: Predicting Human Chess Moves When Opening Theory Disappears**|Maria Rigaki et.al.|[2612.07598v1](http://arxiv.org/abs/2612.07598v1)|null|
 |**2026-12-03**|**Sphere Encoders for One-Step Text-to-Image Generation**|Ruchit Rawal et.al.|[2612.06311v1](http://arxiv.org/abs/2612.06311v1)|null|
 |**2026-12-03**|**DexNDF: Object-Aware Geometric Dexterous Hand Priors**|Zuhao Liu et.al.|[2612.06306v1](http://arxiv.org/abs/2612.06306v1)|null|
 |**2026-12-03**|**RoboLINE: Learning Interaction-Aware Navigation from Egocentric Human Videos**|Mingfei Chen et.al.|[2612.06297v1](http://arxiv.org/abs/2612.06297v1)|null|

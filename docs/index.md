@@ -2,15 +2,19 @@
 layout: default
 ---
 
-## Updated on 2026.12.08
+## Updated on 2026.12.09
 ## 6D Pose
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-08**|**Vision-language models as zero-shot annotators for animal pose estimation**|Genji Kawakita et.al.|[2612.13460v1](http://arxiv.org/abs/2612.13460v1)|null|
+|**2026-12-08**|**L4Re:Low-Rank Motion Fields for Pose-Free Reconstruction of Editable 4D Gaussian Assets**|Bingbing Hu et.al.|[2612.13131v1](http://arxiv.org/abs/2612.13131v1)|null|
+|**2026-12-08**|**What Does It Cost to Go Online? Depth-Scale Consistency in Causal 3D Point Tracking**|Leonard Klüpfel et.al.|[2612.12897v1](http://arxiv.org/abs/2612.12897v1)|null|
+|**2026-12-08**|**ParticleNavigation: Sampling-based Active Inference for Range-based Mobile Robot Navigation on a Prior Map**|Takumi Nakao et.al.|[2612.12269v1](http://arxiv.org/abs/2612.12269v1)|null|
 |**2026-12-07**|**From Words to Rows: Prompt-Conditioned Real-Time Semantic Mapping for Agricultural Robots**|Travimadox Webb et.al.|[2612.11650v1](http://arxiv.org/abs/2612.11650v1)|null|
 |**2026-12-07**|**RGB SLAM with Deep Flow Priors and Per-Pixel Planar Gaussian Representations**|Pengchong Hu et.al.|[2612.11255v1](http://arxiv.org/abs/2612.11255v1)|null|
 |**2026-12-07**|**PRISM: Prompt-Queried Rotation-Equivariant Representations for Outdoor Point Cloud Registration under Large Rotations**|Guohao Peng et.al.|[2612.11085v1](http://arxiv.org/abs/2612.11085v1)|null|
-|**2026-12-07**|**A Contact-Force-Informed Benchmark for Manipulation Relationship Detection in Cluttered Tabletop Scenes**|Yucen Peng et.al.|[2612.10335v1](http://arxiv.org/abs/2612.10335v1)|null|
+|**2026-12-08**|**ManipRelaD: A Contact-Force-Informed Benchmark for Manipulation Relationship Detection in Cluttered Tabletop Scenes**|Yucen Peng et.al.|[2612.10335v2](http://arxiv.org/abs/2612.10335v2)|null|
 |**2026-12-07**|**Temporally Enhanced Global 3D Human Pose Estimation from Radar Point Clouds**|Dohee Cho et.al.|[2612.10279v1](http://arxiv.org/abs/2612.10279v1)|null|
 |**2026-12-07**|**Keep the Geometry, Update the Certificate: Recoverable Free-Space Mapping under Relative Pose Uncertainty**|Lingpeng Chen et.al.|[2612.10264v1](http://arxiv.org/abs/2612.10264v1)|null|
 |**2026-12-05**|**LIVIO: A High-Precision Lidar-Visual-Inertial Odometry via Filtering and Optimization**|Bo Dong et.al.|[2612.08793v1](http://arxiv.org/abs/2612.08793v1)|null|
@@ -3934,6 +3938,7 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-08**|**Unified Hypothesis-Driven Multi-Object Tracking and Point Cloud Segmentation for Asynchronous Automotive Radars**|Honglin He et.al.|[2612.12224v1](http://arxiv.org/abs/2612.12224v1)|null|
 |**2026-11-24**|**SplatSeg3D: Efficient Zero-Shot 3D Segmentation via Point Cloud Surfelization and Splatting**|Sandeep Inuganti et.al.|[2611.32716v1](http://arxiv.org/abs/2611.32716v1)|null|
 |**2026-11-21**|**Recurrent Point Transformer via Test-Time Training**|Wentao Zhou et.al.|[2611.29059v1](http://arxiv.org/abs/2611.29059v1)|null|
 |**2026-11-13**|**Multi-level latent-diffusion adaptation for cross-region point cloud segmentation of ancient terraces**|Sina Mohammadi et.al.|[2611.18033v1](http://arxiv.org/abs/2611.18033v1)|null|
@@ -4221,6 +4226,16 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-08**|**TS-ICL v2: A Continuous Time Series Foundation Model for Forecasting, Imputation and Classification**|Etienne Le Naour et.al.|[2612.13610v1](http://arxiv.org/abs/2612.13610v1)|null|
+|**2026-12-08**|**TimeH2O: A Foundation Model for Time Series Forecasting**|Branden Murray et.al.|[2612.13597v1](http://arxiv.org/abs/2612.13597v1)|null|
+|**2026-12-08**|**WüNLP at COILD-INDIC-MT 2026: LoRA-Tuned LLMs for Direct Indic-Indic Translation and the Cost of Romanization**|Ravi Kiran Chikkala et.al.|[2612.13565v1](http://arxiv.org/abs/2612.13565v1)|null|
+|**2026-12-08**|**Adaptive Behavioral Foundation Models: Continual Training from Reward-Free Experience**|Akash Karthikeyan et.al.|[2612.13513v1](http://arxiv.org/abs/2612.13513v1)|null|
+|**2026-12-08**|**Sample&Fuse: Enhancing Feed-Forward 3D Gaussian Splatting Renders with Per-Ray Depth Distributions**|Aaron Olender et.al.|[2612.13496v1](http://arxiv.org/abs/2612.13496v1)|null|
+|**2026-12-08**|**Vision-language models as zero-shot annotators for animal pose estimation**|Genji Kawakita et.al.|[2612.13460v1](http://arxiv.org/abs/2612.13460v1)|null|
+|**2026-12-08**|**Overlapotron: Zero-Shot Molecular Transfer for Quantum State Preparation**|Kouhei Nakaji et.al.|[2612.13434v1](http://arxiv.org/abs/2612.13434v1)|null|
+|**2026-12-08**|**Observation-Guided Test-Time Refinement in Singularity Space**|Eli Bar-Yosef et.al.|[2612.12979v1](http://arxiv.org/abs/2612.12979v1)|null|
+|**2026-12-08**|**What Really Matters in Zero-Shot Image Captioning?**|Giacomo Pacini et.al.|[2612.12973v1](http://arxiv.org/abs/2612.12973v1)|null|
+|**2026-12-08**|**Motion Atlas: Zero-Shot Humanoid Control via Execution-Aware Graph Search**|Gao Zhu et.al.|[2612.12968v1](http://arxiv.org/abs/2612.12968v1)|null|
 |**2026-12-07**|**WorldGround3D: Any-Prompt Monocular 3D Grounding in the Wild**|Shihao Wang et.al.|[2612.11709v1](http://arxiv.org/abs/2612.11709v1)|null|
 |**2026-12-07**|**Outcome-Gated Reread Credit: Zero-Hyperparameter Token-Level Credit Assignment for Grounded RLVR**|Jinyuan Zhang et.al.|[2612.11646v1](http://arxiv.org/abs/2612.11646v1)|null|
 |**2026-12-07**|**Video Forensic Self-Descriptions: Leveraging Temporally Distributed Forensic Microstructures for Zero-Shot Detection of AI-Generated Videos**|Aref Azizpour et.al.|[2612.11557v1](http://arxiv.org/abs/2612.11557v1)|null|

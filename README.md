@@ -1,4 +1,4 @@
-## Updated on 2026.12.09
+## Updated on 2026.12.11
 <details>
   <summary>Table of Contents</summary>
   <ol>
@@ -13,7 +13,15 @@
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
-|**2026-12-08**|**Vision-language models as zero-shot annotators for animal pose estimation**|Genji Kawakita et.al.|[2612.13460v1](http://arxiv.org/abs/2612.13460v1)|null|
+|**2026-12-10**|**A Judge Is All You Need: Adding Control to Editing Models without Paired Data**|Chen Liu et.al.|[2612.17229v1](http://arxiv.org/abs/2612.17229v1)|null|
+|**2026-12-10**|**REVEAL: Agentic In-Hand Manipulation for Visual Exploration**|Jiaju Yin et.al.|[2612.16866v1](http://arxiv.org/abs/2612.16866v1)|null|
+|**2026-12-10**|**Volume Pose Transformer: Ambiguity-Aware Volumetric Correspondence for 6D Pose Estimation**|Yufan Zhou et.al.|[2612.16380v1](http://arxiv.org/abs/2612.16380v1)|null|
+|**2026-12-10**|**Latent Attention Models: Self-Supervised Representation Learning for Geometry Foundation Models**|Zhengqing Wang et.al.|[2612.15965v1](http://arxiv.org/abs/2612.15965v1)|null|
+|**2026-12-10**|**RF-Keypoint: Continuous Density for Efficient Pose Estimation**|Isaac Robinson et.al.|[2612.15952v1](http://arxiv.org/abs/2612.15952v1)|null|
+|**2026-12-09**|**How a Small Pose Term Removes the Local Minima of Image-Based Visual Servoing: A Saddle-Node Analysis of Hybrid 2D/3D Control**|A. H. Abdul Hafez et.al.|[2612.15817v1](http://arxiv.org/abs/2612.15817v1)|null|
+|**2026-12-09**|**RFspkSSM: Spiking State Space Models for Efficient Radar Target Recognition**|Praval Gupta et.al.|[2612.15153v1](http://arxiv.org/abs/2612.15153v1)|null|
+|**2026-12-09**|**From Correspondence to Pose: Semantic Canonical Fields for Category-Level Object Pose Estimation**|Yihan Chen et.al.|[2612.14750v1](http://arxiv.org/abs/2612.14750v1)|null|
+|**2026-12-10**|**Vision-language models as zero-shot annotators for animal pose estimation**|Genji Kawakita et.al.|[2612.13460v2](http://arxiv.org/abs/2612.13460v2)|null|
 |**2026-12-08**|**L4Re:Low-Rank Motion Fields for Pose-Free Reconstruction of Editable 4D Gaussian Assets**|Bingbing Hu et.al.|[2612.13131v1](http://arxiv.org/abs/2612.13131v1)|null|
 |**2026-12-08**|**What Does It Cost to Go Online? Depth-Scale Consistency in Causal 3D Point Tracking**|Leonard Klüpfel et.al.|[2612.12897v1](http://arxiv.org/abs/2612.12897v1)|null|
 |**2026-12-08**|**ParticleNavigation: Sampling-based Active Inference for Range-based Mobile Robot Navigation on a Prior Map**|Takumi Nakao et.al.|[2612.12269v1](http://arxiv.org/abs/2612.12269v1)|null|
@@ -3554,7 +3562,7 @@
 |**2022-12-11**|**Context-aware 6D Pose Estimation of Known Objects using RGB-D data**|Ankit Kumar et.al.|[2212.05560v1](http://arxiv.org/abs/2212.05560v1)|null|
 |**2023-01-30**|**Category-Level 6D Object Pose Estimation with Flexible Vector-Based Rotation Representation**|Wei Chen et.al.|[2212.04632v2](http://arxiv.org/abs/2212.04632v2)|null|
 
-<p align=right>(<a href=#Updated-on-20261209>back to top</a>)</p>
+<p align=right>(<a href=#Updated-on-20261211>back to top</a>)</p>
 
 ## Point Cloud Registration
 
@@ -3942,12 +3950,13 @@
 |**2023-02-25**|**Accurate Gaussian Process Distance Fields with applications to Echolocation and Mapping**|Cedric Le Gentil et.al.|[2302.13005v1](http://arxiv.org/abs/2302.13005v1)|null|
 |**2023-02-14**|**Point Cloud Registration for LiDAR and Photogrammetric Data: a Critical Synthesis and Performance Analysis on Classic and Deep Learning Algorithms**|Ningli Xu et.al.|[2302.07184v1](http://arxiv.org/abs/2302.07184v1)|**[link](https://github.com/gdaosu/awesome-pointcloudregistration)**|
 
-<p align=right>(<a href=#Updated-on-20261209>back to top</a>)</p>
+<p align=right>(<a href=#Updated-on-20261211>back to top</a>)</p>
 
 ## Point Cloud Segmentation
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-09**|**Chord: Unifying Gaussian Splat and Point Cloud Pretraining via Semantics and Instance Grouping**|Yue Li et.al.|[2612.15166v1](http://arxiv.org/abs/2612.15166v1)|null|
 |**2026-12-08**|**Unified Hypothesis-Driven Multi-Object Tracking and Point Cloud Segmentation for Asynchronous Automotive Radars**|Honglin He et.al.|[2612.12224v1](http://arxiv.org/abs/2612.12224v1)|null|
 |**2026-11-24**|**SplatSeg3D: Efficient Zero-Shot 3D Segmentation via Point Cloud Surfelization and Splatting**|Sandeep Inuganti et.al.|[2611.32716v1](http://arxiv.org/abs/2611.32716v1)|null|
 |**2026-11-21**|**Recurrent Point Transformer via Test-Time Training**|Wentao Zhou et.al.|[2611.29059v1](http://arxiv.org/abs/2611.29059v1)|null|
@@ -4232,12 +4241,22 @@
 |**2023-06-02**|**Transformer-Based Visual Segmentation: A Survey**|Xiangtai Li et.al.|[2304.09854v2](http://arxiv.org/abs/2304.09854v2)|**[link](https://github.com/lxtgh/awesome-segmentation-with-transformer)**|
 |**2023-04-11**|**Feature-assisted interactive geometry reconstruction in 3D point clouds using incremental region growing**|Attila Szabo et.al.|[2304.05109v1](http://arxiv.org/abs/2304.05109v1)|null|
 
-<p align=right>(<a href=#Updated-on-20261209>back to top</a>)</p>
+<p align=right>(<a href=#Updated-on-20261211>back to top</a>)</p>
 
 ## Zero-shot
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-10**|**Generative Action Synthesis: Inferring Robot Actions from Kinematic Demonstrations**|Elvis Hsieh et.al.|[2612.17334v1](http://arxiv.org/abs/2612.17334v1)|null|
+|**2026-12-10**|**CanonMimic: A Canonical Interface for Zero-Shot Motion Tracking on Unseen Humanoids**|Gaoxiang Zhao et.al.|[2612.17317v1](http://arxiv.org/abs/2612.17317v1)|null|
+|**2026-12-10**|**Know Where Photos Don't: A Place-Knowledge Prior for Image Geolocation**|Dinura Dissanayake et.al.|[2612.17307v1](http://arxiv.org/abs/2612.17307v1)|null|
+|**2026-12-10**|**ATLAS: Agentic ASR Tuning for Research Labor Scaling**|Masao Someki et.al.|[2612.17287v1](http://arxiv.org/abs/2612.17287v1)|null|
+|**2026-12-10**|**DocTwin: A Paired, Factorized Dataset for Generative Document Forgery Detection**|Qianqi Yan et.al.|[2612.17277v1](http://arxiv.org/abs/2612.17277v1)|null|
+|**2026-12-10**|**Learning Acoustic Scene Decomposition**|Yiduo Hao et.al.|[2612.17263v1](http://arxiv.org/abs/2612.17263v1)|null|
+|**2026-12-10**|**UpMimic: Unified Physical Grounding of Heterogeneous Motion and Diverse Shapes in Human-Object Interaction**|Junyu Zhang et.al.|[2612.17239v1](http://arxiv.org/abs/2612.17239v1)|null|
+|**2026-12-10**|**A Judge Is All You Need: Adding Control to Editing Models without Paired Data**|Chen Liu et.al.|[2612.17229v1](http://arxiv.org/abs/2612.17229v1)|null|
+|**2026-12-10**|**PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent**|Ruiyang Si et.al.|[2612.17172v1](http://arxiv.org/abs/2612.17172v1)|null|
+|**2026-12-10**|**Boosting Driving World Models with LiDAR Supervision**|Stéphane Eilles-Chan Way et.al.|[2612.17126v1](http://arxiv.org/abs/2612.17126v1)|null|
 |**2026-12-08**|**TS-ICL v2: A Continuous Time Series Foundation Model for Forecasting, Imputation and Classification**|Etienne Le Naour et.al.|[2612.13610v1](http://arxiv.org/abs/2612.13610v1)|null|
 |**2026-12-08**|**TimeH2O: A Foundation Model for Time Series Forecasting**|Branden Murray et.al.|[2612.13597v1](http://arxiv.org/abs/2612.13597v1)|null|
 |**2026-12-08**|**WüNLP at COILD-INDIC-MT 2026: LoRA-Tuned LLMs for Direct Indic-Indic Translation and the Cost of Romanization**|Ravi Kiran Chikkala et.al.|[2612.13565v1](http://arxiv.org/abs/2612.13565v1)|null|
@@ -12943,5 +12962,5 @@
 |**2023-07-03**|**Segment Anything Meets Point Tracking**|Frano Rajič et.al.|[2307.01197v1](http://arxiv.org/abs/2307.01197v1)|**[link](https://github.com/syscv/sam-pt)**|
 |**2023-07-03**|**Iterative Zero-Shot LLM Prompting for Knowledge Graph Construction**|Salvatore Carta et.al.|[2307.01128v1](http://arxiv.org/abs/2307.01128v1)|null|
 
-<p align=right>(<a href=#Updated-on-20261209>back to top</a>)</p>
+<p align=right>(<a href=#Updated-on-20261211>back to top</a>)</p>
 

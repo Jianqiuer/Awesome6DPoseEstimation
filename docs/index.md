@@ -2,7 +2,7 @@
 layout: default
 ---
 
-## Updated on 2026.12.11
+## Updated on 2026.12.13
 ## 6D Pose
 
 | Publish Date | Title | Authors | PDF | Code |

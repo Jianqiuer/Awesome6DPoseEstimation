@@ -2,11 +2,14 @@
 layout: default
 ---
 
-## Updated on 2026.12.13
+## Updated on 2026.12.14
 ## 6D Pose
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-11**|**RivetAR: Continuous Dynamic Anchoring for Mobile Augmented Reality**|Zhanhong Huang et.al.|[2612.17794v1](http://arxiv.org/abs/2612.17794v1)|null|
+|**2026-12-10**|**EgoREACH: A Real-World Egocentric Dataset of Actions, Camera Trajectories, and 3D Hand Poses at Work**|Jikai Wang et.al.|[2612.17667v1](http://arxiv.org/abs/2612.17667v1)|null|
+|**2026-12-10**|**Keeping Features in View: Interval-Certified Visibility and Convergence of Hybrid Visual Servoing Under Sampled-Data Control**|A. H. Abdul Hafez et.al.|[2612.17563v1](http://arxiv.org/abs/2612.17563v1)|null|
 |**2026-12-10**|**A Judge Is All You Need: Adding Control to Editing Models without Paired Data**|Chen Liu et.al.|[2612.17229v1](http://arxiv.org/abs/2612.17229v1)|null|
 |**2026-12-10**|**REVEAL: Agentic In-Hand Manipulation for Visual Exploration**|Jiaju Yin et.al.|[2612.16866v1](http://arxiv.org/abs/2612.16866v1)|null|
 |**2026-12-10**|**Volume Pose Transformer: Ambiguity-Aware Volumetric Correspondence for 6D Pose Estimation**|Yufan Zhou et.al.|[2612.16380v1](http://arxiv.org/abs/2612.16380v1)|null|
@@ -4235,6 +4238,16 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-11**|**Neural Motion Generator: Learning Ordered Multi-Goal Motion without Demonstrations**|Chen Yang et.al.|[2612.18506v1](http://arxiv.org/abs/2612.18506v1)|null|
+|**2026-12-11**|**Scale-Weighted Lloyd-Max Activation Codebooks for Low-Bit LLM Quantization**|Seokhun Park et.al.|[2612.18502v1](http://arxiv.org/abs/2612.18502v1)|null|
+|**2026-12-11**|**Beyond Outcome: Trajectory-Driven Prompt Optimization via Multi-Dimensional Rewards**|Zhixiang Liang et.al.|[2612.18356v1](http://arxiv.org/abs/2612.18356v1)|null|
+|**2026-12-11**|**RISC-3D: Reconstructing Interactive 3D Scenes from Real-World Captures**|Fengyi Chen et.al.|[2612.18343v1](http://arxiv.org/abs/2612.18343v1)|null|
+|**2026-12-11**|**SurgAnon: Out-of-Body Detection in Robotic Surgical Video via Gated Multi-Prompt Text Fusion with Temporal Modeling**|Suyash Kumar et.al.|[2612.18295v1](http://arxiv.org/abs/2612.18295v1)|null|
+|**2026-12-11**|**SAFARI: Target-Adaptive Search over Functional Regions for Zero-Shot Object Navigation**|Kaibo Jin et.al.|[2612.18237v1](http://arxiv.org/abs/2612.18237v1)|null|
+|**2026-12-11**|**Kin- $Π$ : Physics-Normalized Policies for Zero-Shot Humanoid Control**|Mohamed Adjel et.al.|[2612.18220v1](http://arxiv.org/abs/2612.18220v1)|null|
+|**2026-12-11**|**Evaluating Cross-Lingual Transfer of Pretrained Speech Separation Models to Bengali Using the BanglaMix-v1 Dataset**|Saim Ahmed Emon et.al.|[2612.18206v1](http://arxiv.org/abs/2612.18206v1)|null|
+|**2026-12-11**|**Towards Few-Shot Sign Language Recognition**|Haoran Chen et.al.|[2612.18177v1](http://arxiv.org/abs/2612.18177v1)|null|
+|**2026-12-11**|**ZETA-NAV: Zero-Shot Traversability-Aware Navigation for Uncertain Off-Road Environments**|Karthik Nambiar et.al.|[2612.18174v1](http://arxiv.org/abs/2612.18174v1)|null|
 |**2026-12-10**|**Generative Action Synthesis: Inferring Robot Actions from Kinematic Demonstrations**|Elvis Hsieh et.al.|[2612.17334v1](http://arxiv.org/abs/2612.17334v1)|null|
 |**2026-12-10**|**CanonMimic: A Canonical Interface for Zero-Shot Motion Tracking on Unseen Humanoids**|Gaoxiang Zhao et.al.|[2612.17317v1](http://arxiv.org/abs/2612.17317v1)|null|
 |**2026-12-10**|**Know Where Photos Don't: A Place-Knowledge Prior for Image Geolocation**|Dinura Dissanayake et.al.|[2612.17307v1](http://arxiv.org/abs/2612.17307v1)|null|

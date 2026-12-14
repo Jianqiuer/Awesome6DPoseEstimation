@@ -1,4 +1,4 @@
-## Updated on 2026.12.13
+## Updated on 2026.12.14
 <details>
   <summary>Table of Contents</summary>
   <ol>
@@ -13,6 +13,9 @@
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-11**|**RivetAR: Continuous Dynamic Anchoring for Mobile Augmented Reality**|Zhanhong Huang et.al.|[2612.17794v1](http://arxiv.org/abs/2612.17794v1)|null|
+|**2026-12-10**|**EgoREACH: A Real-World Egocentric Dataset of Actions, Camera Trajectories, and 3D Hand Poses at Work**|Jikai Wang et.al.|[2612.17667v1](http://arxiv.org/abs/2612.17667v1)|null|
+|**2026-12-10**|**Keeping Features in View: Interval-Certified Visibility and Convergence of Hybrid Visual Servoing Under Sampled-Data Control**|A. H. Abdul Hafez et.al.|[2612.17563v1](http://arxiv.org/abs/2612.17563v1)|null|
 |**2026-12-10**|**A Judge Is All You Need: Adding Control to Editing Models without Paired Data**|Chen Liu et.al.|[2612.17229v1](http://arxiv.org/abs/2612.17229v1)|null|
 |**2026-12-10**|**REVEAL: Agentic In-Hand Manipulation for Visual Exploration**|Jiaju Yin et.al.|[2612.16866v1](http://arxiv.org/abs/2612.16866v1)|null|
 |**2026-12-10**|**Volume Pose Transformer: Ambiguity-Aware Volumetric Correspondence for 6D Pose Estimation**|Yufan Zhou et.al.|[2612.16380v1](http://arxiv.org/abs/2612.16380v1)|null|
@@ -3562,7 +3565,7 @@
 |**2022-12-11**|**Context-aware 6D Pose Estimation of Known Objects using RGB-D data**|Ankit Kumar et.al.|[2212.05560v1](http://arxiv.org/abs/2212.05560v1)|null|
 |**2023-01-30**|**Category-Level 6D Object Pose Estimation with Flexible Vector-Based Rotation Representation**|Wei Chen et.al.|[2212.04632v2](http://arxiv.org/abs/2212.04632v2)|null|
 
-<p align=right>(<a href=#Updated-on-20261213>back to top</a>)</p>
+<p align=right>(<a href=#Updated-on-20261214>back to top</a>)</p>
 
 ## Point Cloud Registration
 
@@ -3950,7 +3953,7 @@
 |**2023-02-25**|**Accurate Gaussian Process Distance Fields with applications to Echolocation and Mapping**|Cedric Le Gentil et.al.|[2302.13005v1](http://arxiv.org/abs/2302.13005v1)|null|
 |**2023-02-14**|**Point Cloud Registration for LiDAR and Photogrammetric Data: a Critical Synthesis and Performance Analysis on Classic and Deep Learning Algorithms**|Ningli Xu et.al.|[2302.07184v1](http://arxiv.org/abs/2302.07184v1)|**[link](https://github.com/gdaosu/awesome-pointcloudregistration)**|
 
-<p align=right>(<a href=#Updated-on-20261213>back to top</a>)</p>
+<p align=right>(<a href=#Updated-on-20261214>back to top</a>)</p>
 
 ## Point Cloud Segmentation
 
@@ -4241,12 +4244,22 @@
 |**2023-06-02**|**Transformer-Based Visual Segmentation: A Survey**|Xiangtai Li et.al.|[2304.09854v2](http://arxiv.org/abs/2304.09854v2)|**[link](https://github.com/lxtgh/awesome-segmentation-with-transformer)**|
 |**2023-04-11**|**Feature-assisted interactive geometry reconstruction in 3D point clouds using incremental region growing**|Attila Szabo et.al.|[2304.05109v1](http://arxiv.org/abs/2304.05109v1)|null|
 
-<p align=right>(<a href=#Updated-on-20261213>back to top</a>)</p>
+<p align=right>(<a href=#Updated-on-20261214>back to top</a>)</p>
 
 ## Zero-shot
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-11**|**Neural Motion Generator: Learning Ordered Multi-Goal Motion without Demonstrations**|Chen Yang et.al.|[2612.18506v1](http://arxiv.org/abs/2612.18506v1)|null|
+|**2026-12-11**|**Scale-Weighted Lloyd-Max Activation Codebooks for Low-Bit LLM Quantization**|Seokhun Park et.al.|[2612.18502v1](http://arxiv.org/abs/2612.18502v1)|null|
+|**2026-12-11**|**Beyond Outcome: Trajectory-Driven Prompt Optimization via Multi-Dimensional Rewards**|Zhixiang Liang et.al.|[2612.18356v1](http://arxiv.org/abs/2612.18356v1)|null|
+|**2026-12-11**|**RISC-3D: Reconstructing Interactive 3D Scenes from Real-World Captures**|Fengyi Chen et.al.|[2612.18343v1](http://arxiv.org/abs/2612.18343v1)|null|
+|**2026-12-11**|**SurgAnon: Out-of-Body Detection in Robotic Surgical Video via Gated Multi-Prompt Text Fusion with Temporal Modeling**|Suyash Kumar et.al.|[2612.18295v1](http://arxiv.org/abs/2612.18295v1)|null|
+|**2026-12-11**|**SAFARI: Target-Adaptive Search over Functional Regions for Zero-Shot Object Navigation**|Kaibo Jin et.al.|[2612.18237v1](http://arxiv.org/abs/2612.18237v1)|null|
+|**2026-12-11**|**Kin- $Π$ : Physics-Normalized Policies for Zero-Shot Humanoid Control**|Mohamed Adjel et.al.|[2612.18220v1](http://arxiv.org/abs/2612.18220v1)|null|
+|**2026-12-11**|**Evaluating Cross-Lingual Transfer of Pretrained Speech Separation Models to Bengali Using the BanglaMix-v1 Dataset**|Saim Ahmed Emon et.al.|[2612.18206v1](http://arxiv.org/abs/2612.18206v1)|null|
+|**2026-12-11**|**Towards Few-Shot Sign Language Recognition**|Haoran Chen et.al.|[2612.18177v1](http://arxiv.org/abs/2612.18177v1)|null|
+|**2026-12-11**|**ZETA-NAV: Zero-Shot Traversability-Aware Navigation for Uncertain Off-Road Environments**|Karthik Nambiar et.al.|[2612.18174v1](http://arxiv.org/abs/2612.18174v1)|null|
 |**2026-12-10**|**Generative Action Synthesis: Inferring Robot Actions from Kinematic Demonstrations**|Elvis Hsieh et.al.|[2612.17334v1](http://arxiv.org/abs/2612.17334v1)|null|
 |**2026-12-10**|**CanonMimic: A Canonical Interface for Zero-Shot Motion Tracking on Unseen Humanoids**|Gaoxiang Zhao et.al.|[2612.17317v1](http://arxiv.org/abs/2612.17317v1)|null|
 |**2026-12-10**|**Know Where Photos Don't: A Place-Knowledge Prior for Image Geolocation**|Dinura Dissanayake et.al.|[2612.17307v1](http://arxiv.org/abs/2612.17307v1)|null|
@@ -12962,5 +12975,5 @@
 |**2023-07-03**|**Segment Anything Meets Point Tracking**|Frano Rajič et.al.|[2307.01197v1](http://arxiv.org/abs/2307.01197v1)|**[link](https://github.com/syscv/sam-pt)**|
 |**2023-07-03**|**Iterative Zero-Shot LLM Prompting for Knowledge Graph Construction**|Salvatore Carta et.al.|[2307.01128v1](http://arxiv.org/abs/2307.01128v1)|null|
 
-<p align=right>(<a href=#Updated-on-20261213>back to top</a>)</p>
+<p align=right>(<a href=#Updated-on-20261214>back to top</a>)</p>
 

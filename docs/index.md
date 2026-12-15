@@ -7,6 +7,16 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-14**|**EgoWrist: Reconstructing World-Space Hand Interaction from Head and Wrist Videos**|Naru Suzuki et.al.|[2612.22525v1](http://arxiv.org/abs/2612.22525v1)|null|
+|**2026-12-14**|**SemPose-Fi: Label-Free Cross-Environment Wi-Fi Pose Estimation via Semantic CSI Transmission**|Phuc Hong Nguyen et.al.|[2612.22460v1](http://arxiv.org/abs/2612.22460v1)|null|
+|**2026-12-14**|**CamTrace: Emergent Correspondence in Image-to-3D Generators Reveals the Camera Pose**|Oscar Breiner et.al.|[2612.22282v1](http://arxiv.org/abs/2612.22282v1)|null|
+|**2026-12-14**|**GeoPilot: Pretrained Geometry Transformers as Endpoint Predictors for Iterative 3D Reconstruction**|Qianliang Wu et.al.|[2612.22227v1](http://arxiv.org/abs/2612.22227v1)|null|
+|**2026-12-14**|**VGGM-Nexus: Unified Visual Geometry-Grounded Model**|Chen Zhao et.al.|[2612.22103v1](http://arxiv.org/abs/2612.22103v1)|null|
+|**2026-12-14**|**Finite-Patch CVO for Sampling-Aware Local Point Cloud Registration**|Qinghe Liu et.al.|[2612.21749v1](http://arxiv.org/abs/2612.21749v1)|null|
+|**2026-12-14**|**Q-HOP: Query-Conditioned 3D Hand-Object Pose Estimation in Multi-Object Egocentric Scenes**|Siddhant Bansal et.al.|[2612.21414v1](http://arxiv.org/abs/2612.21414v1)|null|
+|**2026-12-13**|**A Multimodal Approach to Detect Driver Drowsiness**|Mayur S. Gowda et.al.|[2612.20440v1](http://arxiv.org/abs/2612.20440v1)|null|
+|**2026-12-12**|**AlignTac: Learning Precise Contact Geometry and Pose from Sparse Labels**|I-Hsuan Huang et.al.|[2612.20198v1](http://arxiv.org/abs/2612.20198v1)|null|
+|**2026-12-12**|**Pose Is Not All You Need: Task-Adaptive Perception Routing and Conformal Distillation for Animal Behavior**|Chen Yang et.al.|[2612.20160v1](http://arxiv.org/abs/2612.20160v1)|null|
 |**2026-12-11**|**RivetAR: Continuous Dynamic Anchoring for Mobile Augmented Reality**|Zhanhong Huang et.al.|[2612.17794v1](http://arxiv.org/abs/2612.17794v1)|null|
 |**2026-12-10**|**EgoREACH: A Real-World Egocentric Dataset of Actions, Camera Trajectories, and 3D Hand Poses at Work**|Jikai Wang et.al.|[2612.17667v1](http://arxiv.org/abs/2612.17667v1)|null|
 |**2026-12-10**|**Keeping Features in View: Interval-Certified Visibility and Convergence of Hybrid Visual Servoing Under Sampled-Data Control**|A. H. Abdul Hafez et.al.|[2612.17563v1](http://arxiv.org/abs/2612.17563v1)|null|
@@ -3563,7 +3573,8 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
-|**2026-12-07**|**PRISM: Prompt-Queried Rotation-Equivariant Representations for Outdoor Point Cloud Registration under Large Rotations**|Guohao Peng et.al.|[2612.11085v1](http://arxiv.org/abs/2612.11085v1)|null|
+|**2026-12-14**|**Finite-Patch CVO for Sampling-Aware Local Point Cloud Registration**|Qinghe Liu et.al.|[2612.21749v1](http://arxiv.org/abs/2612.21749v1)|null|
+|**2026-12-13**|**PRISM: Prompt-Queried Rotation-Equivariant Representations for Outdoor Point Cloud Registration under Large Rotations**|Guohao Peng et.al.|[2612.11085v2](http://arxiv.org/abs/2612.11085v2)|null|
 |**2026-12-02**|**Inverse Density Weighting for Degeneracy-Robust Point Cloud Registration in Information Imbalance Scenarios**|Zhichao Gou et.al.|[2612.03804v1](http://arxiv.org/abs/2612.03804v1)|null|
 |**2026-11-27**|**Structure-Constrained Optimal Transport for Pulmonary Vessel Point Cloud Registration in Longitudinal Chest CT**|Chou Mo et.al.|[2611.37901v1](http://arxiv.org/abs/2611.37901v1)|null|
 |**2026-11-21**|**PointNeXt Adapter Improved Model for BIM Component Defect Association under Construction Images and Design Model Attributes**|Na Yu et.al.|[2611.28820v1](http://arxiv.org/abs/2611.28820v1)|null|
@@ -4238,6 +4249,16 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-14**|**Track Action Model: Repurposing a 3D Point Tracker as a Generalizable Manipulation Policy**|Jini Yang et.al.|[2612.22942v1](http://arxiv.org/abs/2612.22942v1)|null|
+|**2026-12-14**|**Direct Text-Driven Humanoid Control as Motion Diffusion**|Zichong Meng et.al.|[2612.22772v1](http://arxiv.org/abs/2612.22772v1)|null|
+|**2026-12-14**|**PI-DANN: Physics-Informed Domain-Adversarial Networks for Zero-Shot Cross-Domain Wi-Fi Sensing**|Tianchen Ma et.al.|[2612.22668v1](http://arxiv.org/abs/2612.22668v1)|null|
+|**2026-12-14**|**Text-Bridged Contrastive Pretraining with Privileged CT Information for Chest Radiographs**|João Renato Ribeiro Manesco et.al.|[2612.22637v1](http://arxiv.org/abs/2612.22637v1)|null|
+|**2026-12-14**|**DriveRSI: Recursive Self-Improvement of World Action Models for End-to-end Autonomous Driving**|Zhenjie Yang et.al.|[2612.22613v1](http://arxiv.org/abs/2612.22613v1)|null|
+|**2026-12-14**|**Borrowing Another Model's Eyes: Zero-Shot Cross-Modal Transfer to Text-Only LLMs**|Adrian Catalan et.al.|[2612.22508v1](http://arxiv.org/abs/2612.22508v1)|null|
+|**2026-12-14**|**SuperDexGen: Generating Dexterous Manipulation Demonstrations from Egocentric Human Videos via Hand-Object Tracking and Contact-Guided Curriculum Learning**|Yixuan Li et.al.|[2612.22349v1](http://arxiv.org/abs/2612.22349v1)|null|
+|**2026-12-14**|**Zero-Shot Logical Reasoning for Arbitrarily Structured Queries on Knowledge Graphs**|Seheon Kim et.al.|[2612.22311v1](http://arxiv.org/abs/2612.22311v1)|null|
+|**2026-12-14**|**Med-SeNaTra: Content-Adaptive Grouping for Generalizable Medical Image Segmentation**|Luca Drole et.al.|[2612.22310v1](http://arxiv.org/abs/2612.22310v1)|null|
+|**2026-12-14**|**PoseSpecGS: Pose-Aligned Multimodal Gaussian Splatting with Spectrum-Response Rendering**|Tao Cheng et.al.|[2612.22300v1](http://arxiv.org/abs/2612.22300v1)|null|
 |**2026-12-11**|**Neural Motion Generator: Learning Ordered Multi-Goal Motion without Demonstrations**|Chen Yang et.al.|[2612.18506v1](http://arxiv.org/abs/2612.18506v1)|null|
 |**2026-12-11**|**Scale-Weighted Lloyd-Max Activation Codebooks for Low-Bit LLM Quantization**|Seokhun Park et.al.|[2612.18502v1](http://arxiv.org/abs/2612.18502v1)|null|
 |**2026-12-11**|**Beyond Outcome: Trajectory-Driven Prompt Optimization via Multi-Dimensional Rewards**|Zhixiang Liang et.al.|[2612.18356v1](http://arxiv.org/abs/2612.18356v1)|null|

@@ -1,4 +1,4 @@
-## Updated on 2026.12.15
+## Updated on 2026.12.16
 <details>
   <summary>Table of Contents</summary>
   <ol>
@@ -13,6 +13,10 @@
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-15**|**OSKA: Open-Schema Skeleton Construction for Diverse Animal Anatomy**|Tianye Ding et.al.|[2612.25136v1](http://arxiv.org/abs/2612.25136v1)|null|
+|**2026-12-15**|**Reconstruct to Recognize: Geometric Pretraining as a Foundation for Visual Disambiguation**|Kevin Sheridan et.al.|[2612.25124v1](http://arxiv.org/abs/2612.25124v1)|null|
+|**2026-12-15**|**MASTR: Multi-Relational Adaptive Spatial-Temporal Graph Reasoning for 3D Human Pose Estimation**|Ruochen Li et.al.|[2612.24963v1](http://arxiv.org/abs/2612.24963v1)|null|
+|**2026-12-15**|**Construct3R: Constructivist Perception for Long-Sequence 3D Reconstruction**|Jing Gao et.al.|[2612.23658v1](http://arxiv.org/abs/2612.23658v1)|null|
 |**2026-12-14**|**EgoWrist: Reconstructing World-Space Hand Interaction from Head and Wrist Videos**|Naru Suzuki et.al.|[2612.22525v1](http://arxiv.org/abs/2612.22525v1)|null|
 |**2026-12-14**|**SemPose-Fi: Label-Free Cross-Environment Wi-Fi Pose Estimation via Semantic CSI Transmission**|Phuc Hong Nguyen et.al.|[2612.22460v1](http://arxiv.org/abs/2612.22460v1)|null|
 |**2026-12-14**|**CamTrace: Emergent Correspondence in Image-to-3D Generators Reveals the Camera Pose**|Oscar Breiner et.al.|[2612.22282v1](http://arxiv.org/abs/2612.22282v1)|null|
@@ -3575,7 +3579,7 @@
 |**2022-12-11**|**Context-aware 6D Pose Estimation of Known Objects using RGB-D data**|Ankit Kumar et.al.|[2212.05560v1](http://arxiv.org/abs/2212.05560v1)|null|
 |**2023-01-30**|**Category-Level 6D Object Pose Estimation with Flexible Vector-Based Rotation Representation**|Wei Chen et.al.|[2212.04632v2](http://arxiv.org/abs/2212.04632v2)|null|
 
-<p align=right>(<a href=#Updated-on-20261215>back to top</a>)</p>
+<p align=right>(<a href=#Updated-on-20261216>back to top</a>)</p>
 
 ## Point Cloud Registration
 
@@ -3964,7 +3968,7 @@
 |**2023-02-25**|**Accurate Gaussian Process Distance Fields with applications to Echolocation and Mapping**|Cedric Le Gentil et.al.|[2302.13005v1](http://arxiv.org/abs/2302.13005v1)|null|
 |**2023-02-14**|**Point Cloud Registration for LiDAR and Photogrammetric Data: a Critical Synthesis and Performance Analysis on Classic and Deep Learning Algorithms**|Ningli Xu et.al.|[2302.07184v1](http://arxiv.org/abs/2302.07184v1)|**[link](https://github.com/gdaosu/awesome-pointcloudregistration)**|
 
-<p align=right>(<a href=#Updated-on-20261215>back to top</a>)</p>
+<p align=right>(<a href=#Updated-on-20261216>back to top</a>)</p>
 
 ## Point Cloud Segmentation
 
@@ -4255,12 +4259,22 @@
 |**2023-06-02**|**Transformer-Based Visual Segmentation: A Survey**|Xiangtai Li et.al.|[2304.09854v2](http://arxiv.org/abs/2304.09854v2)|**[link](https://github.com/lxtgh/awesome-segmentation-with-transformer)**|
 |**2023-04-11**|**Feature-assisted interactive geometry reconstruction in 3D point clouds using incremental region growing**|Attila Szabo et.al.|[2304.05109v1](http://arxiv.org/abs/2304.05109v1)|null|
 
-<p align=right>(<a href=#Updated-on-20261215>back to top</a>)</p>
+<p align=right>(<a href=#Updated-on-20261216>back to top</a>)</p>
 
 ## Zero-shot
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-15**|**SafeUMM: Safety Alignment of Unified Multimodal Models with Learned Refinement and Utility-Aware Rewards**|Viet Nguyen et.al.|[2612.25141v1](http://arxiv.org/abs/2612.25141v1)|null|
+|**2026-12-15**|**RoboRSIBench: Benchmarking Recursive Self-Improvement in Embodied Agents**|Weiye Hu et.al.|[2612.25122v1](http://arxiv.org/abs/2612.25122v1)|null|
+|**2026-12-15**|**TokenGeo: Dense Differential Token Matching for Zero-Shot UAV-Satellite Geo-Localization**|Cong Pan et.al.|[2612.25006v1](http://arxiv.org/abs/2612.25006v1)|null|
+|**2026-12-15**|**Can Vision-Language Models Follow the References in Architectural Drawings? A Benchmark of Grounded Links**|Kamil Sabbagh et.al.|[2612.24993v1](http://arxiv.org/abs/2612.24993v1)|null|
+|**2026-12-15**|**When Vision Needs a Second Look: Tool-Augmented Iterative Perception for Earth Observation**|Atul Dev et.al.|[2612.24920v1](http://arxiv.org/abs/2612.24920v1)|null|
+|**2026-12-15**|**ToMATOS: Tokens Meaningfully Aligned to Object Semantics**|Shubham Dokania et.al.|[2612.24770v1](http://arxiv.org/abs/2612.24770v1)|null|
+|**2026-12-15**|**VisualReasoningGym: Adaptive and Verifiable RLVR Datasets for Compositional Reasoning Across Scientific and Natural Images**|Ashkan Mirzaei et.al.|[2612.24740v1](http://arxiv.org/abs/2612.24740v1)|null|
+|**2026-12-15**|**Done or Gone Wrong, at a Glance: An Online Judge for Closed-Loop Embodied Agents**|Xudong Li et.al.|[2612.24607v1](http://arxiv.org/abs/2612.24607v1)|null|
+|**2026-12-15**|**EvoDRL: Evolve, Distill, and Reinforce -- From Self-Evolving LLM Portfolios to Compact Students under Sparse Feedback**|Junyi Bian et.al.|[2612.24603v1](http://arxiv.org/abs/2612.24603v1)|null|
+|**2026-12-15**|**IwaPE: Symplectic Positional Encoding via the Iwasawa Decomposition**|Zhongping Ji et.al.|[2612.24572v1](http://arxiv.org/abs/2612.24572v1)|null|
 |**2026-12-14**|**Track Action Model: Repurposing a 3D Point Tracker as a Generalizable Manipulation Policy**|Jini Yang et.al.|[2612.22942v1](http://arxiv.org/abs/2612.22942v1)|null|
 |**2026-12-14**|**Direct Text-Driven Humanoid Control as Motion Diffusion**|Zichong Meng et.al.|[2612.22772v1](http://arxiv.org/abs/2612.22772v1)|null|
 |**2026-12-14**|**PI-DANN: Physics-Informed Domain-Adversarial Networks for Zero-Shot Cross-Domain Wi-Fi Sensing**|Tianchen Ma et.al.|[2612.22668v1](http://arxiv.org/abs/2612.22668v1)|null|
@@ -12996,5 +13010,5 @@
 |**2023-07-03**|**Segment Anything Meets Point Tracking**|Frano Rajič et.al.|[2307.01197v1](http://arxiv.org/abs/2307.01197v1)|**[link](https://github.com/syscv/sam-pt)**|
 |**2023-07-03**|**Iterative Zero-Shot LLM Prompting for Knowledge Graph Construction**|Salvatore Carta et.al.|[2307.01128v1](http://arxiv.org/abs/2307.01128v1)|null|
 
-<p align=right>(<a href=#Updated-on-20261215>back to top</a>)</p>
+<p align=right>(<a href=#Updated-on-20261216>back to top</a>)</p>
 

@@ -1,4 +1,4 @@
-## Updated on 2026.12.16
+## Updated on 2026.12.17
 <details>
   <summary>Table of Contents</summary>
   <ol>
@@ -13,6 +13,9 @@
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-16**|**SSUP3R: Geometric 3D Vision That Surpasses Its Supervision**|Junyu Xie et.al.|[2612.27153v1](http://arxiv.org/abs/2612.27153v1)|null|
+|**2026-12-16**|**Efficient Graph-based Tactile Processing with Canonical Marker Coding**|Kaichen Shi et.al.|[2612.26967v1](http://arxiv.org/abs/2612.26967v1)|null|
+|**2026-12-16**|**EgoReal: Scaling Egocentric 3D Human Pose Estimation in the Wild**|Hairong Qu et.al.|[2612.26540v1](http://arxiv.org/abs/2612.26540v1)|null|
 |**2026-12-15**|**OSKA: Open-Schema Skeleton Construction for Diverse Animal Anatomy**|Tianye Ding et.al.|[2612.25136v1](http://arxiv.org/abs/2612.25136v1)|null|
 |**2026-12-15**|**Reconstruct to Recognize: Geometric Pretraining as a Foundation for Visual Disambiguation**|Kevin Sheridan et.al.|[2612.25124v1](http://arxiv.org/abs/2612.25124v1)|null|
 |**2026-12-15**|**MASTR: Multi-Relational Adaptive Spatial-Temporal Graph Reasoning for 3D Human Pose Estimation**|Ruochen Li et.al.|[2612.24963v1](http://arxiv.org/abs/2612.24963v1)|null|
@@ -3579,12 +3582,14 @@
 |**2022-12-11**|**Context-aware 6D Pose Estimation of Known Objects using RGB-D data**|Ankit Kumar et.al.|[2212.05560v1](http://arxiv.org/abs/2212.05560v1)|null|
 |**2023-01-30**|**Category-Level 6D Object Pose Estimation with Flexible Vector-Based Rotation Representation**|Wei Chen et.al.|[2212.04632v2](http://arxiv.org/abs/2212.04632v2)|null|
 
-<p align=right>(<a href=#Updated-on-20261216>back to top</a>)</p>
+<p align=right>(<a href=#Updated-on-20261217>back to top</a>)</p>
 
 ## Point Cloud Registration
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-16**|**Not All Pairs Need All Correspondences: Correspondence-Adaptive Budgets with Calibrated Risk for Robust Point Cloud Registration**|Aleix Francia Albert et.al.|[2612.27150v1](http://arxiv.org/abs/2612.27150v1)|null|
+|**2026-12-16**|**Cross-Modal Prior-Guided Training with Visual Foundation Models for Unsupervised LiDAR Point Cloud Registration**|Kezheng Xiong et.al.|[2612.26093v1](http://arxiv.org/abs/2612.26093v1)|null|
 |**2026-12-14**|**Finite-Patch CVO for Sampling-Aware Local Point Cloud Registration**|Qinghe Liu et.al.|[2612.21749v1](http://arxiv.org/abs/2612.21749v1)|null|
 |**2026-12-13**|**PRISM: Prompt-Queried Rotation-Equivariant Representations for Outdoor Point Cloud Registration under Large Rotations**|Guohao Peng et.al.|[2612.11085v2](http://arxiv.org/abs/2612.11085v2)|null|
 |**2026-12-02**|**Inverse Density Weighting for Degeneracy-Robust Point Cloud Registration in Information Imbalance Scenarios**|Zhichao Gou et.al.|[2612.03804v1](http://arxiv.org/abs/2612.03804v1)|null|
@@ -3968,7 +3973,7 @@
 |**2023-02-25**|**Accurate Gaussian Process Distance Fields with applications to Echolocation and Mapping**|Cedric Le Gentil et.al.|[2302.13005v1](http://arxiv.org/abs/2302.13005v1)|null|
 |**2023-02-14**|**Point Cloud Registration for LiDAR and Photogrammetric Data: a Critical Synthesis and Performance Analysis on Classic and Deep Learning Algorithms**|Ningli Xu et.al.|[2302.07184v1](http://arxiv.org/abs/2302.07184v1)|**[link](https://github.com/gdaosu/awesome-pointcloudregistration)**|
 
-<p align=right>(<a href=#Updated-on-20261216>back to top</a>)</p>
+<p align=right>(<a href=#Updated-on-20261217>back to top</a>)</p>
 
 ## Point Cloud Segmentation
 
@@ -4259,12 +4264,22 @@
 |**2023-06-02**|**Transformer-Based Visual Segmentation: A Survey**|Xiangtai Li et.al.|[2304.09854v2](http://arxiv.org/abs/2304.09854v2)|**[link](https://github.com/lxtgh/awesome-segmentation-with-transformer)**|
 |**2023-04-11**|**Feature-assisted interactive geometry reconstruction in 3D point clouds using incremental region growing**|Attila Szabo et.al.|[2304.05109v1](http://arxiv.org/abs/2304.05109v1)|null|
 
-<p align=right>(<a href=#Updated-on-20261216>back to top</a>)</p>
+<p align=right>(<a href=#Updated-on-20261217>back to top</a>)</p>
 
 ## Zero-shot
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-16**|**InstantProtect: Zero-Shot Facial Privacy Protection via Identity-Anchored Dual Guidance**|Dong Han et.al.|[2612.27171v1](http://arxiv.org/abs/2612.27171v1)|null|
+|**2026-12-16**|**Learner Insight Tracing: Natural Language Knowledge States that Predict Future Work**|Juliette Woodrow et.al.|[2612.27012v1](http://arxiv.org/abs/2612.27012v1)|null|
+|**2026-12-16**|**StreamRUA: Full-Duplex Streaming Robot-Use Agents**|Lin Yao et.al.|[2612.26902v1](http://arxiv.org/abs/2612.26902v1)|null|
+|**2026-12-16**|**VLMark: Vision-Language Guided Geometry Grounding for Cross-Domain Facial Landmark Detection**|Zhoujun Ying et.al.|[2612.26847v1](http://arxiv.org/abs/2612.26847v1)|null|
+|**2026-12-16**|**Learning to forecast time series independently of the observer**|Divyansh Gupta et.al.|[2612.26736v1](http://arxiv.org/abs/2612.26736v1)|null|
+|**2026-12-16**|**Low-Rank Camera Removal for Foundation-Model Gait Recognition**|Vidit Vidit et.al.|[2612.26682v1](http://arxiv.org/abs/2612.26682v1)|null|
+|**2026-12-16**|**How Much Do Human Body Priors Inform 3D Gaze?**|Chuhan Jiao et.al.|[2612.26668v1](http://arxiv.org/abs/2612.26668v1)|null|
+|**2026-12-16**|**READit: Rapid and Efficient Attention-based Distillation for Irregularly Sampled Light Curves**|Torsha Majumder et.al.|[2612.26645v1](http://arxiv.org/abs/2612.26645v1)|null|
+|**2026-12-16**|**Generalised Deep Null Space Networks with Variational Selection Operators**|Zihan Lin et.al.|[2612.26611v1](http://arxiv.org/abs/2612.26611v1)|null|
+|**2026-12-16**|**RSC-Toolkit: Toward Unified and Reproducible Evaluation of Respiratory Sound Classification**|Doyoung Kwon et.al.|[2612.26571v1](http://arxiv.org/abs/2612.26571v1)|null|
 |**2026-12-15**|**SafeUMM: Safety Alignment of Unified Multimodal Models with Learned Refinement and Utility-Aware Rewards**|Viet Nguyen et.al.|[2612.25141v1](http://arxiv.org/abs/2612.25141v1)|null|
 |**2026-12-15**|**RoboRSIBench: Benchmarking Recursive Self-Improvement in Embodied Agents**|Weiye Hu et.al.|[2612.25122v1](http://arxiv.org/abs/2612.25122v1)|null|
 |**2026-12-15**|**TokenGeo: Dense Differential Token Matching for Zero-Shot UAV-Satellite Geo-Localization**|Cong Pan et.al.|[2612.25006v1](http://arxiv.org/abs/2612.25006v1)|null|
@@ -13010,5 +13025,5 @@
 |**2023-07-03**|**Segment Anything Meets Point Tracking**|Frano Rajič et.al.|[2307.01197v1](http://arxiv.org/abs/2307.01197v1)|**[link](https://github.com/syscv/sam-pt)**|
 |**2023-07-03**|**Iterative Zero-Shot LLM Prompting for Knowledge Graph Construction**|Salvatore Carta et.al.|[2307.01128v1](http://arxiv.org/abs/2307.01128v1)|null|
 
-<p align=right>(<a href=#Updated-on-20261216>back to top</a>)</p>
+<p align=right>(<a href=#Updated-on-20261217>back to top</a>)</p>
 

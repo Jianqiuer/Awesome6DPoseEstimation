@@ -7,6 +7,7 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-17**|**EndoChrono: Time-Anchored Gaussians for Sequential 4D Reconstruction From Endoscopic Video**|Taoyu Wu et.al.|[2612.29123v1](http://arxiv.org/abs/2612.29123v1)|null|
 |**2026-12-17**|**Spatially Generalizable 3D Human Pose Estimation Using Distributed Streamlined mmWave Radars**|Qian Li et.al.|[2612.28641v1](http://arxiv.org/abs/2612.28641v1)|null|
 |**2026-12-17**|**EgoFusion: Joint Head-Wrist Visual-Inertial Odometry in the Wild**|Jiahao Ai et.al.|[2612.28282v1](http://arxiv.org/abs/2612.28282v1)|null|
 |**2026-12-17**|**CrossViewReasoner: Spatial Reasoning for Active Perception**|Zhongyao Tuo et.al.|[2612.28172v1](http://arxiv.org/abs/2612.28172v1)|null|
@@ -4264,6 +4265,12 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-17**|**MEO-WM: Multi-view Efficiency-Oriented World Model for Better Zero-Shot Robotic Planning**|Yiwei Lyu et.al.|[2612.29441v1](http://arxiv.org/abs/2612.29441v1)|null|
+|**2026-12-17**|**HierGeo: Place-Aware Image-Text Retrieval for Earth Observation**|Shubham Patle et.al.|[2612.29418v1](http://arxiv.org/abs/2612.29418v1)|null|
+|**2026-12-17**|**EgoCraft: A Recipe for Turning Human Experience into Robot Skills**|Yan Huang et.al.|[2612.29351v1](http://arxiv.org/abs/2612.29351v1)|null|
+|**2026-12-17**|**Beyond the Edited Patches: Cross-Token Recovery after Gradient-Selected Edits in Two Vision Transformers**|Zirui Hu et.al.|[2612.29129v1](http://arxiv.org/abs/2612.29129v1)|null|
+|**2026-12-17**|**HERON-WorldRUA-Preview: Agentic Robots That Understand Their World Instead of Memorizing Tasks**|Baorui Ma et.al.|[2612.29099v1](http://arxiv.org/abs/2612.29099v1)|null|
+|**2026-12-17**|**Robuster SAM: Robustifying Segment Anything through Attack-Conditioned Low-Rank Capacity Allocation**|Qi Song et.al.|[2612.29075v1](http://arxiv.org/abs/2612.29075v1)|null|
 |**2026-12-17**|**PEAR-Go: Learning to Use Robots Efficiently**|Zigeng Chen et.al.|[2612.29072v1](http://arxiv.org/abs/2612.29072v1)|null|
 |**2026-12-17**|**NePO: Matrix-Free Multilevel Preconditioning and Learned Optimization for Injective Surface Parameterization**|Leyi Zhu et.al.|[2612.29053v1](http://arxiv.org/abs/2612.29053v1)|null|
 |**2026-12-17**|**Agentic Behavioral Perception with SubtleLens: Evolving Harnesses for Nonverbal Shifts in Dyadic Interaction**|Junjie Chen et.al.|[2612.29005v1](http://arxiv.org/abs/2612.29005v1)|null|

@@ -2,11 +2,16 @@
 layout: default
 ---
 
-## Updated on 2026.12.17
+## Updated on 2026.12.18
 ## 6D Pose
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-17**|**Spatially Generalizable 3D Human Pose Estimation Using Distributed Streamlined mmWave Radars**|Qian Li et.al.|[2612.28641v1](http://arxiv.org/abs/2612.28641v1)|null|
+|**2026-12-17**|**EgoFusion: Joint Head-Wrist Visual-Inertial Odometry in the Wild**|Jiahao Ai et.al.|[2612.28282v1](http://arxiv.org/abs/2612.28282v1)|null|
+|**2026-12-17**|**CrossViewReasoner: Spatial Reasoning for Active Perception**|Zhongyao Tuo et.al.|[2612.28172v1](http://arxiv.org/abs/2612.28172v1)|null|
+|**2026-12-17**|**Pose-JEPA: Learning Pose-Grounded Representation for Latent World Models**|Kenta Ito et.al.|[2612.27869v1](http://arxiv.org/abs/2612.27869v1)|null|
+|**2026-12-17**|**RigiTree: Pose-Free 4D Reconstruction of Dynamic Urban Scenes from a Moving Camera Rig**|Vladislav Lomtev et.al.|[2612.27727v1](http://arxiv.org/abs/2612.27727v1)|null|
 |**2026-12-16**|**SSUP3R: Geometric 3D Vision That Surpasses Its Supervision**|Junyu Xie et.al.|[2612.27153v1](http://arxiv.org/abs/2612.27153v1)|null|
 |**2026-12-16**|**Efficient Graph-based Tactile Processing with Canonical Marker Coding**|Kaichen Shi et.al.|[2612.26967v1](http://arxiv.org/abs/2612.26967v1)|null|
 |**2026-12-16**|**EgoReal: Scaling Egocentric 3D Human Pose Estimation in the Wild**|Hairong Qu et.al.|[2612.26540v1](http://arxiv.org/abs/2612.26540v1)|null|
@@ -3969,6 +3974,7 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-17**|**Accurate Structural Parameter Measurement of Railway Catenary Cantilever Devices via 3-D Point-Cloud Segmentation and Axis Refinement**|Yongkang Pi et.al.|[2612.28440v1](http://arxiv.org/abs/2612.28440v1)|null|
 |**2026-12-09**|**Chord: Unifying Gaussian Splat and Point Cloud Pretraining via Semantics and Instance Grouping**|Yue Li et.al.|[2612.15166v1](http://arxiv.org/abs/2612.15166v1)|null|
 |**2026-12-08**|**Unified Hypothesis-Driven Multi-Object Tracking and Point Cloud Segmentation for Asynchronous Automotive Radars**|Honglin He et.al.|[2612.12224v1](http://arxiv.org/abs/2612.12224v1)|null|
 |**2026-11-24**|**SplatSeg3D: Efficient Zero-Shot 3D Segmentation via Point Cloud Surfelization and Splatting**|Sandeep Inuganti et.al.|[2611.32716v1](http://arxiv.org/abs/2611.32716v1)|null|
@@ -4258,6 +4264,16 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-17**|**PEAR-Go: Learning to Use Robots Efficiently**|Zigeng Chen et.al.|[2612.29072v1](http://arxiv.org/abs/2612.29072v1)|null|
+|**2026-12-17**|**NePO: Matrix-Free Multilevel Preconditioning and Learned Optimization for Injective Surface Parameterization**|Leyi Zhu et.al.|[2612.29053v1](http://arxiv.org/abs/2612.29053v1)|null|
+|**2026-12-17**|**Agentic Behavioral Perception with SubtleLens: Evolving Harnesses for Nonverbal Shifts in Dyadic Interaction**|Junjie Chen et.al.|[2612.29005v1](http://arxiv.org/abs/2612.29005v1)|null|
+|**2026-12-17**|**Forecasting a Gannon: Does a Time-Series Foundation Model Know a Superstorm When It Sees One?**|Jayabrata Bhaduri et.al.|[2612.28912v1](http://arxiv.org/abs/2612.28912v1)|null|
+|**2026-12-17**|**Latent-X3: Antibody Design for Frontier Therapeutic Challenges**| Latent Labs Team et.al.|[2612.28900v1](http://arxiv.org/abs/2612.28900v1)|null|
+|**2026-12-17**|**FastRebase: Online Low-Rank State Compression for Linear-Attention Decoding**|Sangheon Lee et.al.|[2612.28739v1](http://arxiv.org/abs/2612.28739v1)|null|
+|**2026-12-17**|**OERG: Odd-Even Response Geometry for Efficient Test-Time Adversarial Defense of VLMs**|Hongru Huang et.al.|[2612.28616v1](http://arxiv.org/abs/2612.28616v1)|null|
+|**2026-12-17**|**A Benchmarking and Evaluation Framework for Measuring the Performance of Large Language Models in Open-Ended Medical Question Answering**|Ella Zarandi et.al.|[2612.28533v1](http://arxiv.org/abs/2612.28533v1)|null|
+|**2026-12-17**|**OptLoop: Joint Step-and-Loop Allocation for Looped Diffusion Transformers**|Jin Li et.al.|[2612.28420v1](http://arxiv.org/abs/2612.28420v1)|null|
+|**2026-12-17**|**CloudCLIP: Leveraging Point Clouds for Geolocalization of Images**|Noah Oberweis et.al.|[2612.28410v1](http://arxiv.org/abs/2612.28410v1)|null|
 |**2026-12-16**|**InstantProtect: Zero-Shot Facial Privacy Protection via Identity-Anchored Dual Guidance**|Dong Han et.al.|[2612.27171v1](http://arxiv.org/abs/2612.27171v1)|null|
 |**2026-12-16**|**Learner Insight Tracing: Natural Language Knowledge States that Predict Future Work**|Juliette Woodrow et.al.|[2612.27012v1](http://arxiv.org/abs/2612.27012v1)|null|
 |**2026-12-16**|**StreamRUA: Full-Duplex Streaming Robot-Use Agents**|Lin Yao et.al.|[2612.26902v1](http://arxiv.org/abs/2612.26902v1)|null|

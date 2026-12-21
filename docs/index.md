@@ -7,11 +7,15 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-18**|**Dexterous In-Hand Reorientation via Proprioceptive World Action Model**|Zitong Feng et.al.|[2612.30207v1](http://arxiv.org/abs/2612.30207v1)|null|
+|**2026-12-18**|**HeLi-Loc: Heterogeneous LiDAR Global Localization for Autonomous Driving Systems**|Ziyue Wang et.al.|[2612.29948v1](http://arxiv.org/abs/2612.29948v1)|null|
+|**2026-12-17**|**BOP-Active: Where to look and what to trust in active 6D pose estimation**|Davide Allegro et.al.|[2612.29769v1](http://arxiv.org/abs/2612.29769v1)|null|
+|**2026-12-17**|**SAM-FoundationX: An Open-Source, End-to-End Perception Pipeline for Millimetre-Accurate Zero-Shot 6-DoF Pose Estimation**|Zheng Wang et.al.|[2612.29622v1](http://arxiv.org/abs/2612.29622v1)|null|
 |**2026-12-17**|**EndoChrono: Time-Anchored Gaussians for Sequential 4D Reconstruction From Endoscopic Video**|Taoyu Wu et.al.|[2612.29123v1](http://arxiv.org/abs/2612.29123v1)|null|
 |**2026-12-17**|**Spatially Generalizable 3D Human Pose Estimation Using Distributed Streamlined mmWave Radars**|Qian Li et.al.|[2612.28641v1](http://arxiv.org/abs/2612.28641v1)|null|
 |**2026-12-17**|**EgoFusion: Joint Head-Wrist Visual-Inertial Odometry in the Wild**|Jiahao Ai et.al.|[2612.28282v1](http://arxiv.org/abs/2612.28282v1)|null|
 |**2026-12-17**|**CrossViewReasoner: Spatial Reasoning for Active Perception**|Zhongyao Tuo et.al.|[2612.28172v1](http://arxiv.org/abs/2612.28172v1)|null|
-|**2026-12-17**|**Pose-JEPA: Learning Pose-Grounded Representation for Latent World Models**|Kenta Ito et.al.|[2612.27869v1](http://arxiv.org/abs/2612.27869v1)|null|
+|**2026-12-18**|**Pose-JEPA: Learning Pose-Grounded Representation for Latent World Models**|Kenta Ito et.al.|[2612.27869v2](http://arxiv.org/abs/2612.27869v2)|null|
 |**2026-12-17**|**RigiTree: Pose-Free 4D Reconstruction of Dynamic Urban Scenes from a Moving Camera Rig**|Vladislav Lomtev et.al.|[2612.27727v1](http://arxiv.org/abs/2612.27727v1)|null|
 |**2026-12-16**|**SSUP3R: Geometric 3D Vision That Surpasses Its Supervision**|Junyu Xie et.al.|[2612.27153v1](http://arxiv.org/abs/2612.27153v1)|null|
 |**2026-12-16**|**Efficient Graph-based Tactile Processing with Canonical Marker Coding**|Kaichen Shi et.al.|[2612.26967v1](http://arxiv.org/abs/2612.26967v1)|null|
@@ -4265,6 +4269,16 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-18**|**LARVAE: Lightweight Aligned Residual Variational Autoencoders**|Levon Papikyan et.al.|[2612.31244v1](http://arxiv.org/abs/2612.31244v1)|null|
+|**2026-12-18**|**A VLM and SAM 3 Pipeline for the VistaQA Zero-Shot Grounding Challenge**|Beomjin Ahn et.al.|[2612.31126v1](http://arxiv.org/abs/2612.31126v1)|null|
+|**2026-12-18**|**Streak2Inverse: Measurement-Consistent Zero-Shot Denoising for Dark-Field Computed Tomography**|Ahmed Kallala et.al.|[2612.31054v1](http://arxiv.org/abs/2612.31054v1)|null|
+|**2026-12-18**|**Incoherent Feedback: Eliminating Residual-Stream Massive Activations in Orthogonalized Pretraining**|Peng Xu et.al.|[2612.31016v1](http://arxiv.org/abs/2612.31016v1)|null|
+|**2026-12-18**|**SpatialAfford: Unified Spatial Context Parsing for 3D Affordance Grounding**|Zengran Wang et.al.|[2612.30950v1](http://arxiv.org/abs/2612.30950v1)|null|
+|**2026-12-18**|**Beyond AI for Software Engineering: When Agent Skills Leave the Codebase**|Matteo Vaccargiu et.al.|[2612.30917v1](http://arxiv.org/abs/2612.30917v1)|null|
+|**2026-12-18**|**WorldMirror 3: Scalable Feed-Forward 3D Reconstruction with Geometry-Aware Sparse Attention**|Pengfei Wang et.al.|[2612.30758v1](http://arxiv.org/abs/2612.30758v1)|null|
+|**2026-12-18**|**Do World-Action Models Need Dense World Context? Progressive Sparse Forcing for Action DiTs**|Hua Hu et.al.|[2612.30683v1](http://arxiv.org/abs/2612.30683v1)|null|
+|**2026-12-18**|**AeroDive: Skydive as a Zero-Shot Pilot for Aerial Vision-Language Navigation**|Jiabin Lou et.al.|[2612.30655v1](http://arxiv.org/abs/2612.30655v1)|null|
+|**2026-12-18**|**PhyRes: Retargeting Humanoid Motion for the Controller, Not the Pose**|Keyu Ji et.al.|[2612.30626v1](http://arxiv.org/abs/2612.30626v1)|null|
 |**2026-12-17**|**MEO-WM: Multi-view Efficiency-Oriented World Model for Better Zero-Shot Robotic Planning**|Yiwei Lyu et.al.|[2612.29441v1](http://arxiv.org/abs/2612.29441v1)|null|
 |**2026-12-17**|**HierGeo: Place-Aware Image-Text Retrieval for Earth Observation**|Shubham Patle et.al.|[2612.29418v1](http://arxiv.org/abs/2612.29418v1)|null|
 |**2026-12-17**|**EgoCraft: A Recipe for Turning Human Experience into Robot Skills**|Yan Huang et.al.|[2612.29351v1](http://arxiv.org/abs/2612.29351v1)|null|

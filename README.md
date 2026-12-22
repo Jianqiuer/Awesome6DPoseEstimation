@@ -1,4 +1,4 @@
-## Updated on 2026.12.21
+## Updated on 2026.12.22
 <details>
   <summary>Table of Contents</summary>
   <ol>
@@ -13,6 +13,10 @@
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-21**|**MirrorMan: Closing the Loop from Monocular Video to Real-Time Humanoid Imitation**|Yi Lu et.al.|[2612.34555v1](http://arxiv.org/abs/2612.34555v1)|null|
+|**2026-12-21**|**Manifold Geometry Averaging for Robust SO(3) Rotation Estimation**|Huayi Zhou et.al.|[2612.34033v1](http://arxiv.org/abs/2612.34033v1)|null|
+|**2026-12-21**|**GeoPrune: Task-Aware Training-Free Structured Head Pruning for Visual Geometry Transformers**|Yipu Zhang et.al.|[2612.33895v1](http://arxiv.org/abs/2612.33895v1)|null|
+|**2026-12-19**|**Embodied Visuo-Tactile Intelligence in Robotics: From Predictive Perception and Active Learning to Robust Grasping and Manipulation**|Mohsen Kaboli et.al.|[2612.32233v1](http://arxiv.org/abs/2612.32233v1)|null|
 |**2026-12-18**|**Dexterous In-Hand Reorientation via Proprioceptive World Action Model**|Zitong Feng et.al.|[2612.30207v1](http://arxiv.org/abs/2612.30207v1)|null|
 |**2026-12-18**|**HeLi-Loc: Heterogeneous LiDAR Global Localization for Autonomous Driving Systems**|Ziyue Wang et.al.|[2612.29948v1](http://arxiv.org/abs/2612.29948v1)|null|
 |**2026-12-17**|**BOP-Active: Where to look and what to trust in active 6D pose estimation**|Davide Allegro et.al.|[2612.29769v1](http://arxiv.org/abs/2612.29769v1)|null|
@@ -3592,12 +3596,13 @@
 |**2022-12-11**|**Context-aware 6D Pose Estimation of Known Objects using RGB-D data**|Ankit Kumar et.al.|[2212.05560v1](http://arxiv.org/abs/2212.05560v1)|null|
 |**2023-01-30**|**Category-Level 6D Object Pose Estimation with Flexible Vector-Based Rotation Representation**|Wei Chen et.al.|[2212.04632v2](http://arxiv.org/abs/2212.04632v2)|null|
 
-<p align=right>(<a href=#Updated-on-20261221>back to top</a>)</p>
+<p align=right>(<a href=#Updated-on-20261222>back to top</a>)</p>
 
 ## Point Cloud Registration
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-19**|**Enhancing 3D Visual SLAM via Roadside Infrastructure and Cloud-aggregated References**|Jiahe Cui et.al.|[2612.32457v1](http://arxiv.org/abs/2612.32457v1)|null|
 |**2026-12-16**|**Not All Pairs Need All Correspondences: Correspondence-Adaptive Budgets with Calibrated Risk for Robust Point Cloud Registration**|Aleix Francia Albert et.al.|[2612.27150v1](http://arxiv.org/abs/2612.27150v1)|null|
 |**2026-12-16**|**Cross-Modal Prior-Guided Training with Visual Foundation Models for Unsupervised LiDAR Point Cloud Registration**|Kezheng Xiong et.al.|[2612.26093v1](http://arxiv.org/abs/2612.26093v1)|null|
 |**2026-12-14**|**Finite-Patch CVO for Sampling-Aware Local Point Cloud Registration**|Qinghe Liu et.al.|[2612.21749v1](http://arxiv.org/abs/2612.21749v1)|null|
@@ -3983,12 +3988,13 @@
 |**2023-02-25**|**Accurate Gaussian Process Distance Fields with applications to Echolocation and Mapping**|Cedric Le Gentil et.al.|[2302.13005v1](http://arxiv.org/abs/2302.13005v1)|null|
 |**2023-02-14**|**Point Cloud Registration for LiDAR and Photogrammetric Data: a Critical Synthesis and Performance Analysis on Classic and Deep Learning Algorithms**|Ningli Xu et.al.|[2302.07184v1](http://arxiv.org/abs/2302.07184v1)|**[link](https://github.com/gdaosu/awesome-pointcloudregistration)**|
 
-<p align=right>(<a href=#Updated-on-20261221>back to top</a>)</p>
+<p align=right>(<a href=#Updated-on-20261222>back to top</a>)</p>
 
 ## Point Cloud Segmentation
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-20**|**Splat in Place: Point-Pinned Gaussians for 3D Point Cloud Segmentation**|RenJie Shen et.al.|[2612.32879v1](http://arxiv.org/abs/2612.32879v1)|null|
 |**2026-12-17**|**Accurate Structural Parameter Measurement of Railway Catenary Cantilever Devices via 3-D Point-Cloud Segmentation and Axis Refinement**|Yongkang Pi et.al.|[2612.28440v1](http://arxiv.org/abs/2612.28440v1)|null|
 |**2026-12-09**|**Chord: Unifying Gaussian Splat and Point Cloud Pretraining via Semantics and Instance Grouping**|Yue Li et.al.|[2612.15166v1](http://arxiv.org/abs/2612.15166v1)|null|
 |**2026-12-08**|**Unified Hypothesis-Driven Multi-Object Tracking and Point Cloud Segmentation for Asynchronous Automotive Radars**|Honglin He et.al.|[2612.12224v1](http://arxiv.org/abs/2612.12224v1)|null|
@@ -4275,12 +4281,22 @@
 |**2023-06-02**|**Transformer-Based Visual Segmentation: A Survey**|Xiangtai Li et.al.|[2304.09854v2](http://arxiv.org/abs/2304.09854v2)|**[link](https://github.com/lxtgh/awesome-segmentation-with-transformer)**|
 |**2023-04-11**|**Feature-assisted interactive geometry reconstruction in 3D point clouds using incremental region growing**|Attila Szabo et.al.|[2304.05109v1](http://arxiv.org/abs/2304.05109v1)|null|
 
-<p align=right>(<a href=#Updated-on-20261221>back to top</a>)</p>
+<p align=right>(<a href=#Updated-on-20261222>back to top</a>)</p>
 
 ## Zero-shot
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-21**|**DexWLA: Scaling Embodied Foundation Models for Agentic Dexterous Manipulation**| Sharpa et.al.|[2612.35449v1](http://arxiv.org/abs/2612.35449v1)|null|
+|**2026-12-21**|**Datum: A Simple yet Surprisingly Strong Baseline for Native Robot-Use Agents**|Chubin Zhang et.al.|[2612.35146v1](http://arxiv.org/abs/2612.35146v1)|null|
+|**2026-12-21**|**MotionLeak: Assessing Motion-Based Privacy Leakage in the Age of Multimodal Large Language Models**|Haojie Wu et.al.|[2612.35017v1](http://arxiv.org/abs/2612.35017v1)|null|
+|**2026-12-21**|**CoCoTab: Learning Column Correlations to Fine-Tune Tabular Foundation Models for Insurance Classification**|Binqing Wu et.al.|[2612.34981v1](http://arxiv.org/abs/2612.34981v1)|null|
+|**2026-12-21**|**Laminar Latent Diffusion**|Ivan Oseledets et.al.|[2612.34917v1](http://arxiv.org/abs/2612.34917v1)|null|
+|**2026-12-21**|**Form, Definitions, Structure: What an Ontology Adds for Small Language Models on Manufacturing Logs**|Martino M. L. Pulici et.al.|[2612.34915v1](http://arxiv.org/abs/2612.34915v1)|null|
+|**2026-12-21**|**Assessing the Representation of Suicidal Ideation in Social Media Datasets Relative to Suicide Notes**|Merve Kavut et.al.|[2612.34868v1](http://arxiv.org/abs/2612.34868v1)|null|
+|**2026-12-21**|**When Should Models Adapt? Calibrated Point-wise Gains from the Flip Set**|Linhe Zheng et.al.|[2612.34865v1](http://arxiv.org/abs/2612.34865v1)|null|
+|**2026-12-21**|**Segmentation and Classification of Breast Lesions Using Promptable Models**|Florian Delberghe et.al.|[2612.34848v1](http://arxiv.org/abs/2612.34848v1)|null|
+|**2026-12-21**|**RF-DROPO: Data-Efficient Adaptive Domain Randomization for Zero-Shot Sim-to-Real Transfer of Soft Robot Control Policies**|Andrea Protopapa et.al.|[2612.34831v1](http://arxiv.org/abs/2612.34831v1)|null|
 |**2026-12-18**|**LARVAE: Lightweight Aligned Residual Variational Autoencoders**|Levon Papikyan et.al.|[2612.31244v1](http://arxiv.org/abs/2612.31244v1)|null|
 |**2026-12-18**|**A VLM and SAM 3 Pipeline for the VistaQA Zero-Shot Grounding Challenge**|Beomjin Ahn et.al.|[2612.31126v1](http://arxiv.org/abs/2612.31126v1)|null|
 |**2026-12-18**|**Streak2Inverse: Measurement-Consistent Zero-Shot Denoising for Dark-Field Computed Tomography**|Ahmed Kallala et.al.|[2612.31054v1](http://arxiv.org/abs/2612.31054v1)|null|
@@ -13062,5 +13078,5 @@
 |**2023-07-03**|**Segment Anything Meets Point Tracking**|Frano Rajič et.al.|[2307.01197v1](http://arxiv.org/abs/2307.01197v1)|**[link](https://github.com/syscv/sam-pt)**|
 |**2023-07-03**|**Iterative Zero-Shot LLM Prompting for Knowledge Graph Construction**|Salvatore Carta et.al.|[2307.01128v1](http://arxiv.org/abs/2307.01128v1)|null|
 
-<p align=right>(<a href=#Updated-on-20261221>back to top</a>)</p>
+<p align=right>(<a href=#Updated-on-20261222>back to top</a>)</p>
 

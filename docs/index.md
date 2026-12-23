@@ -2,11 +2,16 @@
 layout: default
 ---
 
-## Updated on 2026.12.22
+## Updated on 2026.12.23
 ## 6D Pose
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-22**|**Matched, but Where? Query-Conditioned Point Prediction for 3DGS-based Visual Localization**|Zizhuo Li et.al.|[2612.37525v1](http://arxiv.org/abs/2612.37525v1)|null|
+|**2026-12-22**|**R2Loc: Raster-and-Ray Geometry for Feed-Forward UAV-to-Map Localization**|Yibin Ye et.al.|[2612.36846v1](http://arxiv.org/abs/2612.36846v1)|null|
+|**2026-12-22**|**Learning from Instructors: Instruction-Guided Tai Chi Action Quality Assessment without Task-Specific Annotations and Training**|Qingwei Shen et.al.|[2612.36555v1](http://arxiv.org/abs/2612.36555v1)|null|
+|**2026-12-22**|**SLoHa: A 4D Human Locomotion Dataset of Scene-constrained Large-object Handling via a Democratic Data Acquisition Solution**|Anran Lin et.al.|[2612.36192v1](http://arxiv.org/abs/2612.36192v1)|null|
+|**2026-12-21**|**StatefulSplats: From Pixels to Pose for 3D Gaussian Splatting Change Detection**|Matthew Strong et.al.|[2612.35960v1](http://arxiv.org/abs/2612.35960v1)|null|
 |**2026-12-21**|**MirrorMan: Closing the Loop from Monocular Video to Real-Time Humanoid Imitation**|Yi Lu et.al.|[2612.34555v1](http://arxiv.org/abs/2612.34555v1)|null|
 |**2026-12-21**|**Manifold Geometry Averaging for Robust SO(3) Rotation Estimation**|Huayi Zhou et.al.|[2612.34033v1](http://arxiv.org/abs/2612.34033v1)|null|
 |**2026-12-21**|**GeoPrune: Task-Aware Training-Free Structured Head Pruning for Visual Geometry Transformers**|Yipu Zhang et.al.|[2612.33895v1](http://arxiv.org/abs/2612.33895v1)|null|
@@ -3594,6 +3599,7 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-22**|**R $^2$ : Geometric Regressors Are Effective Point Cloud Registration Learners**|Hao Deng et.al.|[2612.37025v1](http://arxiv.org/abs/2612.37025v1)|null|
 |**2026-12-19**|**Enhancing 3D Visual SLAM via Roadside Infrastructure and Cloud-aggregated References**|Jiahe Cui et.al.|[2612.32457v1](http://arxiv.org/abs/2612.32457v1)|null|
 |**2026-12-16**|**Not All Pairs Need All Correspondences: Correspondence-Adaptive Budgets with Calibrated Risk for Robust Point Cloud Registration**|Aleix Francia Albert et.al.|[2612.27150v1](http://arxiv.org/abs/2612.27150v1)|null|
 |**2026-12-16**|**Cross-Modal Prior-Guided Training with Visual Foundation Models for Unsupervised LiDAR Point Cloud Registration**|Kezheng Xiong et.al.|[2612.26093v1](http://arxiv.org/abs/2612.26093v1)|null|
@@ -4275,6 +4281,16 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-22**|**Ordered Action Transport for Generative Robot Policies**|Guanting Ye et.al.|[2612.37738v1](http://arxiv.org/abs/2612.37738v1)|null|
+|**2026-12-22**|**Demographic Bias in Text-to-Image Generation: A Cross-Model Assessment of Occupational Stereotypes and Mitigation Strategies**|Adnan Faisal et.al.|[2612.37735v1](http://arxiv.org/abs/2612.37735v1)|null|
+|**2026-12-22**|**When Do System One Models Pay Off? Diagnosing and Adapting Typed Decision Models for Code-Mixed Classification**|BHVSP Subrahmanyam et.al.|[2612.37559v1](http://arxiv.org/abs/2612.37559v1)|null|
+|**2026-12-22**|**RUA-Arena: Benchmarking Recursive Self-Improvement for Robot-Use Agents**|Xingwu Zhang et.al.|[2612.37516v1](http://arxiv.org/abs/2612.37516v1)|null|
+|**2026-12-22**|**PACE: Probabilistic Atom Coding and Entropy-Aware Selection for Zero-Shot Codebook-Based Video Compression**|Mattia Mondino et.al.|[2612.37478v1](http://arxiv.org/abs/2612.37478v1)|null|
+|**2026-12-22**|**Two-pass Trajectory Calibration for Post-training Quantization**|Josep Peiró Ramos et.al.|[2612.37417v1](http://arxiv.org/abs/2612.37417v1)|null|
+|**2026-12-22**|**CourtCode: When and What - Thinking with a Spatiotemporal Code for VLM-Grounded Basketball Event Understanding**|Zhengyi Lu et.al.|[2612.37331v1](http://arxiv.org/abs/2612.37331v1)|null|
+|**2026-12-22**|**AgenDexGrasp: Universal Dexterous Grasping with Agent-Learned Skills**|Xin Fei et.al.|[2612.37328v1](http://arxiv.org/abs/2612.37328v1)|null|
+|**2026-12-22**|**Beyond i.i.d. Streams: Exploiting Label Persistence in Test-Time Adaptation of Vision-Language Models**|Meghna P Ayyar et.al.|[2612.37250v1](http://arxiv.org/abs/2612.37250v1)|null|
+|**2026-12-22**|**RayCode: Thinking with Rays for Zero-Shot Spatial Reasoning**|Zhengyi Lu et.al.|[2612.37097v1](http://arxiv.org/abs/2612.37097v1)|null|
 |**2026-12-21**|**DexWLA: Scaling Embodied Foundation Models for Agentic Dexterous Manipulation**| Sharpa et.al.|[2612.35449v1](http://arxiv.org/abs/2612.35449v1)|null|
 |**2026-12-21**|**Datum: A Simple yet Surprisingly Strong Baseline for Native Robot-Use Agents**|Chubin Zhang et.al.|[2612.35146v1](http://arxiv.org/abs/2612.35146v1)|null|
 |**2026-12-21**|**MotionLeak: Assessing Motion-Based Privacy Leakage in the Age of Multimodal Large Language Models**|Haojie Wu et.al.|[2612.35017v1](http://arxiv.org/abs/2612.35017v1)|null|

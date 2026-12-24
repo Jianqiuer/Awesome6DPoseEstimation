@@ -2,12 +2,17 @@
 layout: default
 ---
 
-## Updated on 2026.12.23
+## Updated on 2026.12.24
 ## 6D Pose
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
-|**2026-12-22**|**Matched, but Where? Query-Conditioned Point Prediction for 3DGS-based Visual Localization**|Zizhuo Li et.al.|[2612.37525v1](http://arxiv.org/abs/2612.37525v1)|null|
+|**2026-12-23**|**ALBUM: Asset Localization By Unified Matching**|Huachen Gao et.al.|[2612.39740v1](http://arxiv.org/abs/2612.39740v1)|null|
+|**2026-12-23**|**TriCycleJEPA: Committing Skeleton Tokens to a Recurrent Tri-Modal Human State**|Xinshun Wang et.al.|[2612.39669v1](http://arxiv.org/abs/2612.39669v1)|null|
+|**2026-12-23**|**FlexIK: a fast, flexible, and differentiable solver for whole-body inverse kinematics**|Sibo Wang-Chen et.al.|[2612.38818v1](http://arxiv.org/abs/2612.38818v1)|null|
+|**2026-12-23**|**GRACE: Generalizable Camera-Agnostic Ray Encoding for 3D Reconstruction**|Jaehun Kim et.al.|[2612.38240v1](http://arxiv.org/abs/2612.38240v1)|null|
+|**2026-12-23**|**Spatially Grounded Affordance Conditioning for Instruction-Guided 6-DoF Grasping**|Xiaodong Li et.al.|[2612.38184v1](http://arxiv.org/abs/2612.38184v1)|null|
+|**2026-12-23**|**Matched, but Where? Query-Conditioned Point Prediction for 3DGS-based Visual Localization**|Zizhuo Li et.al.|[2612.37525v2](http://arxiv.org/abs/2612.37525v2)|null|
 |**2026-12-22**|**R2Loc: Raster-and-Ray Geometry for Feed-Forward UAV-to-Map Localization**|Yibin Ye et.al.|[2612.36846v1](http://arxiv.org/abs/2612.36846v1)|null|
 |**2026-12-22**|**Learning from Instructors: Instruction-Guided Tai Chi Action Quality Assessment without Task-Specific Annotations and Training**|Qingwei Shen et.al.|[2612.36555v1](http://arxiv.org/abs/2612.36555v1)|null|
 |**2026-12-22**|**SLoHa: A 4D Human Locomotion Dataset of Scene-constrained Large-object Handling via a Democratic Data Acquisition Solution**|Anran Lin et.al.|[2612.36192v1](http://arxiv.org/abs/2612.36192v1)|null|
@@ -3599,6 +3604,7 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-23**|**4D-FAR: Fast and Robust 4D Non-rigid Point Cloud Registration from Sparse Correspondences**|Lorenzo Pettinari et.al.|[2612.38684v1](http://arxiv.org/abs/2612.38684v1)|null|
 |**2026-12-22**|**R $^2$ : Geometric Regressors Are Effective Point Cloud Registration Learners**|Hao Deng et.al.|[2612.37025v1](http://arxiv.org/abs/2612.37025v1)|null|
 |**2026-12-19**|**Enhancing 3D Visual SLAM via Roadside Infrastructure and Cloud-aggregated References**|Jiahe Cui et.al.|[2612.32457v1](http://arxiv.org/abs/2612.32457v1)|null|
 |**2026-12-16**|**Not All Pairs Need All Correspondences: Correspondence-Adaptive Budgets with Calibrated Risk for Robust Point Cloud Registration**|Aleix Francia Albert et.al.|[2612.27150v1](http://arxiv.org/abs/2612.27150v1)|null|
@@ -4281,6 +4287,16 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-23**|**MimicNow: Full-Coverage, Large-Scale Motion Tracking in Minutes via World-Model Curricula**|Yen-Jen Wang et.al.|[2612.39768v1](http://arxiv.org/abs/2612.39768v1)|null|
+|**2026-12-23**|**Belief in Hand: Purely Tactile Object Reorientation from Unknown Initial Poses**|Lennart Röstel et.al.|[2612.39744v1](http://arxiv.org/abs/2612.39744v1)|null|
+|**2026-12-23**|**Marlin: Recurrent KV Memory for Looped Language Models**|Konstantinos Sarantinos et.al.|[2612.39723v1](http://arxiv.org/abs/2612.39723v1)|null|
+|**2026-12-23**|**TriCycleJEPA: Committing Skeleton Tokens to a Recurrent Tri-Modal Human State**|Xinshun Wang et.al.|[2612.39669v1](http://arxiv.org/abs/2612.39669v1)|null|
+|**2026-12-23**|**Interpretable Speaker Verification via a Structured Speaker World Model**|Yang Liu et.al.|[2612.39660v1](http://arxiv.org/abs/2612.39660v1)|null|
+|**2026-12-23**|**TacSpace: Kinematic Hand-Cloud Querying with Spatial Tactile-Geometric Fusion for Contact-Rich Dexterous Manipulation**|Xingting Li et.al.|[2612.39639v1](http://arxiv.org/abs/2612.39639v1)|null|
+|**2026-12-23**|**Finding the Zeitgeist in Time Series Foundation Models**|Felix Divo et.al.|[2612.39630v1](http://arxiv.org/abs/2612.39630v1)|null|
+|**2026-12-23**|**Decoupling Individual Trend Modeling and Peer Deviation with Holding-Path Ranking Supervision for Daily Stock Selection**|Zhengyang Fang et.al.|[2612.39572v1](http://arxiv.org/abs/2612.39572v1)|null|
+|**2026-12-23**|**Majstroj: Benchmarking Machine Translation from Classical Chinese into Esperanto with Limited Parallel Data**|Junhong Liang et.al.|[2612.39538v1](http://arxiv.org/abs/2612.39538v1)|null|
+|**2026-12-23**|**FastWhirl: Accelerating and Stabilizing Policy Learning for In-Hand Manipulation**|Jiaju Yin et.al.|[2612.39492v1](http://arxiv.org/abs/2612.39492v1)|null|
 |**2026-12-22**|**Ordered Action Transport for Generative Robot Policies**|Guanting Ye et.al.|[2612.37738v1](http://arxiv.org/abs/2612.37738v1)|null|
 |**2026-12-22**|**Demographic Bias in Text-to-Image Generation: A Cross-Model Assessment of Occupational Stereotypes and Mitigation Strategies**|Adnan Faisal et.al.|[2612.37735v1](http://arxiv.org/abs/2612.37735v1)|null|
 |**2026-12-22**|**When Do System One Models Pay Off? Diagnosing and Adapting Typed Decision Models for Code-Mixed Classification**|BHVSP Subrahmanyam et.al.|[2612.37559v1](http://arxiv.org/abs/2612.37559v1)|null|

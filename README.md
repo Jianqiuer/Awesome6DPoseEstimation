@@ -1,4 +1,4 @@
-## Updated on 2026.12.24
+## Updated on 2026.12.25
 <details>
   <summary>Table of Contents</summary>
   <ol>
@@ -13,7 +13,13 @@
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
-|**2026-12-23**|**ALBUM: Asset Localization By Unified Matching**|Huachen Gao et.al.|[2612.39740v1](http://arxiv.org/abs/2612.39740v1)|null|
+|**2026-12-24**|**HyViGS-SLAM: Hybrid Gaussian Splatting SLAM with Classical Visual-Inertial Estimation and Geometric Foundation Model**|Junxiang Pang et.al.|[2612.41122v1](http://arxiv.org/abs/2612.41122v1)|null|
+|**2026-12-24**|**AdaFF-SLAM: Dense Monocular SLAM with Adaptive Feed-forward Mapping**|Lipu Zhou et.al.|[2612.41073v1](http://arxiv.org/abs/2612.41073v1)|null|
+|**2026-12-24**|**SIFT-4D: Learning Selective Transfer for Feed-forward 4D Reconstruction and Tracking in Real-world Videos**|Xunzhi Zheng et.al.|[2612.40950v1](http://arxiv.org/abs/2612.40950v1)|null|
+|**2026-12-24**|**PanoDPG: Decoupled Pose and Geometry Estimation for High-Resolution Panoramic 3D Reconstruction**|Jing Ou et.al.|[2612.40650v1](http://arxiv.org/abs/2612.40650v1)|null|
+|**2026-12-24**|**Should You Train Your Surgical VFM? An Empirical Study of Freezing, Finetuning, and In-Domain Pretraining**|John J. Han et.al.|[2612.40294v1](http://arxiv.org/abs/2612.40294v1)|null|
+|**2026-12-24**|**ASTRA-6D: A dual-scale synthetic and laboratory dataset for monocular and stereo spacecraft pose estimation**|Yifan Yang et.al.|[2612.40239v1](http://arxiv.org/abs/2612.40239v1)|null|
+|**2026-12-24**|**ALBUM: Asset Localization By Unified Matching**|Huachen Gao et.al.|[2612.39740v2](http://arxiv.org/abs/2612.39740v2)|null|
 |**2026-12-23**|**TriCycleJEPA: Committing Skeleton Tokens to a Recurrent Tri-Modal Human State**|Xinshun Wang et.al.|[2612.39669v1](http://arxiv.org/abs/2612.39669v1)|null|
 |**2026-12-23**|**FlexIK: a fast, flexible, and differentiable solver for whole-body inverse kinematics**|Sibo Wang-Chen et.al.|[2612.38818v1](http://arxiv.org/abs/2612.38818v1)|null|
 |**2026-12-23**|**GRACE: Generalizable Camera-Agnostic Ray Encoding for 3D Reconstruction**|Jaehun Kim et.al.|[2612.38240v1](http://arxiv.org/abs/2612.38240v1)|null|
@@ -3606,7 +3612,7 @@
 |**2022-12-11**|**Context-aware 6D Pose Estimation of Known Objects using RGB-D data**|Ankit Kumar et.al.|[2212.05560v1](http://arxiv.org/abs/2212.05560v1)|null|
 |**2023-01-30**|**Category-Level 6D Object Pose Estimation with Flexible Vector-Based Rotation Representation**|Wei Chen et.al.|[2212.04632v2](http://arxiv.org/abs/2212.04632v2)|null|
 
-<p align=right>(<a href=#Updated-on-20261224>back to top</a>)</p>
+<p align=right>(<a href=#Updated-on-20261225>back to top</a>)</p>
 
 ## Point Cloud Registration
 
@@ -4000,12 +4006,13 @@
 |**2023-02-25**|**Accurate Gaussian Process Distance Fields with applications to Echolocation and Mapping**|Cedric Le Gentil et.al.|[2302.13005v1](http://arxiv.org/abs/2302.13005v1)|null|
 |**2023-02-14**|**Point Cloud Registration for LiDAR and Photogrammetric Data: a Critical Synthesis and Performance Analysis on Classic and Deep Learning Algorithms**|Ningli Xu et.al.|[2302.07184v1](http://arxiv.org/abs/2302.07184v1)|**[link](https://github.com/gdaosu/awesome-pointcloudregistration)**|
 
-<p align=right>(<a href=#Updated-on-20261224>back to top</a>)</p>
+<p align=right>(<a href=#Updated-on-20261225>back to top</a>)</p>
 
 ## Point Cloud Segmentation
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-24**|**PointCRO: Class-Competition Relative Optimization for Point Cloud Segmentation**|Xinxing Yu et.al.|[2612.41213v1](http://arxiv.org/abs/2612.41213v1)|null|
 |**2026-12-20**|**Splat in Place: Point-Pinned Gaussians for 3D Point Cloud Segmentation**|RenJie Shen et.al.|[2612.32879v1](http://arxiv.org/abs/2612.32879v1)|null|
 |**2026-12-17**|**Accurate Structural Parameter Measurement of Railway Catenary Cantilever Devices via 3-D Point-Cloud Segmentation and Axis Refinement**|Yongkang Pi et.al.|[2612.28440v1](http://arxiv.org/abs/2612.28440v1)|null|
 |**2026-12-09**|**Chord: Unifying Gaussian Splat and Point Cloud Pretraining via Semantics and Instance Grouping**|Yue Li et.al.|[2612.15166v1](http://arxiv.org/abs/2612.15166v1)|null|
@@ -4293,12 +4300,22 @@
 |**2023-06-02**|**Transformer-Based Visual Segmentation: A Survey**|Xiangtai Li et.al.|[2304.09854v2](http://arxiv.org/abs/2304.09854v2)|**[link](https://github.com/lxtgh/awesome-segmentation-with-transformer)**|
 |**2023-04-11**|**Feature-assisted interactive geometry reconstruction in 3D point clouds using incremental region growing**|Attila Szabo et.al.|[2304.05109v1](http://arxiv.org/abs/2304.05109v1)|null|
 
-<p align=right>(<a href=#Updated-on-20261224>back to top</a>)</p>
+<p align=right>(<a href=#Updated-on-20261225>back to top</a>)</p>
 
 ## Zero-shot
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-24**|**RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents**|Zhexuan Xu et.al.|[2612.41437v1](http://arxiv.org/abs/2612.41437v1)|null|
+|**2026-12-24**|**ProDigi: Towards Generalized Dexterous Manipulation with Agentic Policies**|Sooyoung Kim et.al.|[2612.41434v1](http://arxiv.org/abs/2612.41434v1)|null|
+|**2026-12-24**|**At the Edge of Medical Understanding: Benchmark for Prediction and Insight Generation on Anomalous Cases**|Mika Littor et.al.|[2612.41423v1](http://arxiv.org/abs/2612.41423v1)|null|
+|**2026-12-24**|**Discriminative Flow Matching: A Teacher-Guided Feature Regularize**|Om Govind Jha et.al.|[2612.41405v1](http://arxiv.org/abs/2612.41405v1)|null|
+|**2026-12-24**|**Group-Splat: Ray-Consistently Quantized Gaussian Features for 3D Scene Segmentation**|Gilhan Park et.al.|[2612.41358v1](http://arxiv.org/abs/2612.41358v1)|null|
+|**2026-12-24**|**Semantically-guided Dynamic Metric Learning for Zero-Shot Urban Traffic State Inference: Leveraging LLM-Augmented Knowledge Graphs**|Guilong Li et.al.|[2612.41272v1](http://arxiv.org/abs/2612.41272v1)|null|
+|**2026-12-24**|**Beyond Full Rank: Jacobian Volume Inversion in Gaussianized JEPAs**|Recep Kerem Çelik et.al.|[2612.41268v1](http://arxiv.org/abs/2612.41268v1)|null|
+|**2026-12-24**|**SocietyFold: Adaptive Multi-Scale Simulation with a Social World Model**|Yuqi Chen et.al.|[2612.41259v1](http://arxiv.org/abs/2612.41259v1)|null|
+|**2026-12-24**|**DuetQ: Jointly Optimizing Codebooks and Assignments for Low-Bit Post-Training Quantization**|Zhexuan Gu et.al.|[2612.41241v1](http://arxiv.org/abs/2612.41241v1)|null|
+|**2026-12-24**|**AWKN-Mark: A Stage-Level Benchmark for Whole-Body Humanoid Loco-Manipulation with Real-to-Sim Validation**|Haoyin Fan et.al.|[2612.41209v1](http://arxiv.org/abs/2612.41209v1)|null|
 |**2026-12-23**|**MimicNow: Full-Coverage, Large-Scale Motion Tracking in Minutes via World-Model Curricula**|Yen-Jen Wang et.al.|[2612.39768v1](http://arxiv.org/abs/2612.39768v1)|null|
 |**2026-12-23**|**Belief in Hand: Purely Tactile Object Reorientation from Unknown Initial Poses**|Lennart Röstel et.al.|[2612.39744v1](http://arxiv.org/abs/2612.39744v1)|null|
 |**2026-12-23**|**Marlin: Recurrent KV Memory for Looped Language Models**|Konstantinos Sarantinos et.al.|[2612.39723v1](http://arxiv.org/abs/2612.39723v1)|null|
@@ -13110,5 +13127,5 @@
 |**2023-07-03**|**Segment Anything Meets Point Tracking**|Frano Rajič et.al.|[2307.01197v1](http://arxiv.org/abs/2307.01197v1)|**[link](https://github.com/syscv/sam-pt)**|
 |**2023-07-03**|**Iterative Zero-Shot LLM Prompting for Knowledge Graph Construction**|Salvatore Carta et.al.|[2307.01128v1](http://arxiv.org/abs/2307.01128v1)|null|
 
-<p align=right>(<a href=#Updated-on-20261224>back to top</a>)</p>
+<p align=right>(<a href=#Updated-on-20261225>back to top</a>)</p>
 

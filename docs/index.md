@@ -7,6 +7,9 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-28**|**SuperVISOR: Visibility-Masked Pose-Heatmap Pretraining for Isolated ASL Recognition**|Wiktor Barańczyk et.al.|[2612.45140v1](http://arxiv.org/abs/2612.45140v1)|null|
+|**2026-12-28**|**GOOD-LO: Geometry-Guided On-Demand Doppler Fusion for Robust FMCW LiDAR Odometry**|Xiaofeng Gao et.al.|[2612.44702v1](http://arxiv.org/abs/2612.44702v1)|null|
+|**2026-12-28**|**PETTS-55K: A Fine-Grained Elite-Gameplay Dataset and Anticipation Framework Towards Professional-Level Robot Table Tennis**|Naoya Takahashi et.al.|[2612.44575v1](http://arxiv.org/abs/2612.44575v1)|null|
 |**2026-12-28**|**Uncertainty-Aware Learning-Based Model Predictive Control for Field Robot Path Following on Snow and Ice**|Ilyas Dawoodjee et.al.|[2612.44045v1](http://arxiv.org/abs/2612.44045v1)|null|
 |**2026-12-27**|**DopplerJEPA: Doppler-Informed Joint-Embedding Predictive Architecture for mmWave-Based Human Pose Estimation**|Hoang Hai Pham et.al.|[2612.43888v1](http://arxiv.org/abs/2612.43888v1)|null|
 |**2026-12-27**|**PanoGS-SLAM: Globally Consistent 3D Gaussian SLAM for Panoramic Streams**|Boyang Lan et.al.|[2612.43588v1](http://arxiv.org/abs/2612.43588v1)|null|
@@ -4301,6 +4304,16 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-28**|**MimicDuo: Co-Designed Differentiable Physics and Policy Learning for General Humanoid Motion Tracking in Minutes**|Yufei Jia et.al.|[2612.45358v1](http://arxiv.org/abs/2612.45358v1)|null|
+|**2026-12-28**|**$η_0$ -RL Towards General Embodied Intelligence**| OpenETA Team et.al.|[2612.45317v1](http://arxiv.org/abs/2612.45317v1)|null|
+|**2026-12-28**|**SinhalaLM: A Compute-Efficient Language Model Trained from Scratch for Sinhala**|Chamara Vishwajith et.al.|[2612.45263v1](http://arxiv.org/abs/2612.45263v1)|null|
+|**2026-12-28**|**PHINN-2: Topology-Conditioned Probabilistic Forecasting of Geomagnetic Storm Recovery in Hourly Dst**|Jayabrata Bhaduri et.al.|[2612.45236v1](http://arxiv.org/abs/2612.45236v1)|null|
+|**2026-12-28**|**Benchmarking Zero-Shot RGB-Thermal Visual Grounding with Multimodal Large Language Models**|Yanfeng Liu et.al.|[2612.45206v1](http://arxiv.org/abs/2612.45206v1)|null|
+|**2026-12-28**|**Tailrace: Severity-Conditioned Heavy-Tailed Flow Matching for Probabilistic Forecasting of Extreme Troughs in Sleep EEG**|Jayabrata Bhaduri et.al.|[2612.45194v1](http://arxiv.org/abs/2612.45194v1)|null|
+|**2026-12-28**|**Quantum-inspired tensor networks reveal hidden anomalies across incomplete multi-band astronomical surveys**|Bin Yang et.al.|[2612.45019v1](http://arxiv.org/abs/2612.45019v1)|null|
+|**2026-12-28**|**GeoDDLT: Depth-Decoupled Landmark Transport for Large-Scale Aerial Visual Geo-Localization**|Mengfan He et.al.|[2612.44997v1](http://arxiv.org/abs/2612.44997v1)|null|
+|**2026-12-28**|**VLMotion: Geometry-Grounded Foundation-Model Planning for Training-Free Robotic Manipulation**|Yichen Liu et.al.|[2612.44968v1](http://arxiv.org/abs/2612.44968v1)|null|
+|**2026-12-28**|**DASH: A Dual-Path Harness for Zero-Shot 3D Grounding with Small VLMs**|Wenting Xu et.al.|[2612.44838v1](http://arxiv.org/abs/2612.44838v1)|null|
 |**2026-12-28**|**SurgMotion-V2: A Video-Native Paradigm for Hour-Scale Multimodal Surgical Video Understanding**|Jinlin Wu et.al.|[2612.44131v1](http://arxiv.org/abs/2612.44131v1)|null|
 |**2026-12-28**|**PATROL-VL: Dual-Rate Surveillance Video Inspection and Stateless Explicit-Window Question Answering via Drift-Free Anchored Motion Potentials**|Yaoyuan Yan et.al.|[2612.44094v1](http://arxiv.org/abs/2612.44094v1)|null|
 |**2026-12-27**|**Material-Informed Spectral Adaptation of a Vessel Foundation Model for In Vivo Whole-Brain Cerebrovascular Segmentation in Photon-Counting Micro-CT**|Siyi Huang et.al.|[2612.43883v1](http://arxiv.org/abs/2612.43883v1)|null|

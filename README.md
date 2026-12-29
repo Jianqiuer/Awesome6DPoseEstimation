@@ -1,4 +1,4 @@
-## Updated on 2026.12.28
+## Updated on 2026.12.29
 <details>
   <summary>Table of Contents</summary>
   <ol>
@@ -13,6 +13,13 @@
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-28**|**Uncertainty-Aware Learning-Based Model Predictive Control for Field Robot Path Following on Snow and Ice**|Ilyas Dawoodjee et.al.|[2612.44045v1](http://arxiv.org/abs/2612.44045v1)|null|
+|**2026-12-27**|**DopplerJEPA: Doppler-Informed Joint-Embedding Predictive Architecture for mmWave-Based Human Pose Estimation**|Hoang Hai Pham et.al.|[2612.43888v1](http://arxiv.org/abs/2612.43888v1)|null|
+|**2026-12-27**|**PanoGS-SLAM: Globally Consistent 3D Gaussian SLAM for Panoramic Streams**|Boyang Lan et.al.|[2612.43588v1](http://arxiv.org/abs/2612.43588v1)|null|
+|**2026-12-27**|**Auto-6DPose: Zero-Shot Object Pose Estimation across Views and Modalities**|Shouzhi Zhao et.al.|[2612.43193v1](http://arxiv.org/abs/2612.43193v1)|null|
+|**2026-12-25**|**Benchmarking and Bridging Cross-Platform Shifts in mmWave Human Radar Pose Estimation**|Haobo Wang et.al.|[2612.42022v1](http://arxiv.org/abs/2612.42022v1)|null|
+|**2026-12-25**|**MotionV2R: LLM-Assisted Clinical Report Generation from Functional Assessment Videos for Patients with Multiple Sclerosis**|Mingrui Ma et.al.|[2612.41711v1](http://arxiv.org/abs/2612.41711v1)|null|
+|**2026-12-25**|**ActMVS++: Online Monocular Active Reconstruction with Accurate Pose Estimation and Hierarchical Planning**|Yixuan Han et.al.|[2612.41688v1](http://arxiv.org/abs/2612.41688v1)|null|
 |**2026-12-24**|**HyViGS-SLAM: Hybrid Gaussian Splatting SLAM with Classical Visual-Inertial Estimation and Geometric Foundation Model**|Junxiang Pang et.al.|[2612.41122v1](http://arxiv.org/abs/2612.41122v1)|null|
 |**2026-12-24**|**AdaFF-SLAM: Dense Monocular SLAM with Adaptive Feed-forward Mapping**|Lipu Zhou et.al.|[2612.41073v1](http://arxiv.org/abs/2612.41073v1)|null|
 |**2026-12-24**|**SIFT-4D: Learning Selective Transfer for Feed-forward 4D Reconstruction and Tracking in Real-world Videos**|Xunzhi Zheng et.al.|[2612.40950v1](http://arxiv.org/abs/2612.40950v1)|null|
@@ -3612,7 +3619,7 @@
 |**2022-12-11**|**Context-aware 6D Pose Estimation of Known Objects using RGB-D data**|Ankit Kumar et.al.|[2212.05560v1](http://arxiv.org/abs/2212.05560v1)|null|
 |**2023-01-30**|**Category-Level 6D Object Pose Estimation with Flexible Vector-Based Rotation Representation**|Wei Chen et.al.|[2212.04632v2](http://arxiv.org/abs/2212.04632v2)|null|
 
-<p align=right>(<a href=#Updated-on-20261228>back to top</a>)</p>
+<p align=right>(<a href=#Updated-on-20261229>back to top</a>)</p>
 
 ## Point Cloud Registration
 
@@ -4006,7 +4013,7 @@
 |**2023-02-25**|**Accurate Gaussian Process Distance Fields with applications to Echolocation and Mapping**|Cedric Le Gentil et.al.|[2302.13005v1](http://arxiv.org/abs/2302.13005v1)|null|
 |**2023-02-14**|**Point Cloud Registration for LiDAR and Photogrammetric Data: a Critical Synthesis and Performance Analysis on Classic and Deep Learning Algorithms**|Ningli Xu et.al.|[2302.07184v1](http://arxiv.org/abs/2302.07184v1)|**[link](https://github.com/gdaosu/awesome-pointcloudregistration)**|
 
-<p align=right>(<a href=#Updated-on-20261228>back to top</a>)</p>
+<p align=right>(<a href=#Updated-on-20261229>back to top</a>)</p>
 
 ## Point Cloud Segmentation
 
@@ -4300,12 +4307,22 @@
 |**2023-06-02**|**Transformer-Based Visual Segmentation: A Survey**|Xiangtai Li et.al.|[2304.09854v2](http://arxiv.org/abs/2304.09854v2)|**[link](https://github.com/lxtgh/awesome-segmentation-with-transformer)**|
 |**2023-04-11**|**Feature-assisted interactive geometry reconstruction in 3D point clouds using incremental region growing**|Attila Szabo et.al.|[2304.05109v1](http://arxiv.org/abs/2304.05109v1)|null|
 
-<p align=right>(<a href=#Updated-on-20261228>back to top</a>)</p>
+<p align=right>(<a href=#Updated-on-20261229>back to top</a>)</p>
 
 ## Zero-shot
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-28**|**SurgMotion-V2: A Video-Native Paradigm for Hour-Scale Multimodal Surgical Video Understanding**|Jinlin Wu et.al.|[2612.44131v1](http://arxiv.org/abs/2612.44131v1)|null|
+|**2026-12-28**|**PATROL-VL: Dual-Rate Surveillance Video Inspection and Stateless Explicit-Window Question Answering via Drift-Free Anchored Motion Potentials**|Yaoyuan Yan et.al.|[2612.44094v1](http://arxiv.org/abs/2612.44094v1)|null|
+|**2026-12-27**|**Material-Informed Spectral Adaptation of a Vessel Foundation Model for In Vivo Whole-Brain Cerebrovascular Segmentation in Photon-Counting Micro-CT**|Siyi Huang et.al.|[2612.43883v1](http://arxiv.org/abs/2612.43883v1)|null|
+|**2026-12-27**|**Beyond Complex Agents: A Simple Premise Check for Hallucination-Aware VQA**|Michael Diskin et.al.|[2612.43800v1](http://arxiv.org/abs/2612.43800v1)|null|
+|**2026-12-27**|**GOLD: Gravity-Free, Orientation-Invariant LiDAR Place Recognition with Utonia-Distilled Features**|Simone Ferrari et.al.|[2612.43654v1](http://arxiv.org/abs/2612.43654v1)|null|
+|**2026-12-27**|**0-CLIP: Training-free Anomaly Detection Hidden in CLIP's Projection**|Chenxu Wu et.al.|[2612.43603v1](http://arxiv.org/abs/2612.43603v1)|null|
+|**2026-12-27**|**Decision Models in Web Crawling: A Case Study on Low-Resource Languages**|Michael Dinzinger et.al.|[2612.43458v1](http://arxiv.org/abs/2612.43458v1)|null|
+|**2026-12-27**|**Feedback-Aware Task Grounding for Embodied Robots under Incomplete Human Guidance**|Yiwei Liu et.al.|[2612.43354v1](http://arxiv.org/abs/2612.43354v1)|null|
+|**2026-12-27**|**SLA-UCB: Retargetable LLM Routing Under Request-Level Outcome Constraints**|Song Lai et.al.|[2612.43348v1](http://arxiv.org/abs/2612.43348v1)|null|
+|**2026-12-27**|**W3C: Learning Who-What-When Coordination for Heuristic Lifelong Multi-Agent Path Finding in Warehouse Automation**|Yang Shen et.al.|[2612.43337v1](http://arxiv.org/abs/2612.43337v1)|null|
 |**2026-12-24**|**RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents**|Zhexuan Xu et.al.|[2612.41437v1](http://arxiv.org/abs/2612.41437v1)|null|
 |**2026-12-24**|**ProDigi: Towards Generalized Dexterous Manipulation with Agentic Policies**|Sooyoung Kim et.al.|[2612.41434v1](http://arxiv.org/abs/2612.41434v1)|null|
 |**2026-12-24**|**At the Edge of Medical Understanding: Benchmark for Prediction and Insight Generation on Anomalous Cases**|Mika Littor et.al.|[2612.41423v1](http://arxiv.org/abs/2612.41423v1)|null|
@@ -13127,5 +13144,5 @@
 |**2023-07-03**|**Segment Anything Meets Point Tracking**|Frano Rajič et.al.|[2307.01197v1](http://arxiv.org/abs/2307.01197v1)|**[link](https://github.com/syscv/sam-pt)**|
 |**2023-07-03**|**Iterative Zero-Shot LLM Prompting for Knowledge Graph Construction**|Salvatore Carta et.al.|[2307.01128v1](http://arxiv.org/abs/2307.01128v1)|null|
 
-<p align=right>(<a href=#Updated-on-20261228>back to top</a>)</p>
+<p align=right>(<a href=#Updated-on-20261229>back to top</a>)</p>
 

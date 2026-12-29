@@ -2,11 +2,18 @@
 layout: default
 ---
 
-## Updated on 2026.12.28
+## Updated on 2026.12.29
 ## 6D Pose
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-28**|**Uncertainty-Aware Learning-Based Model Predictive Control for Field Robot Path Following on Snow and Ice**|Ilyas Dawoodjee et.al.|[2612.44045v1](http://arxiv.org/abs/2612.44045v1)|null|
+|**2026-12-27**|**DopplerJEPA: Doppler-Informed Joint-Embedding Predictive Architecture for mmWave-Based Human Pose Estimation**|Hoang Hai Pham et.al.|[2612.43888v1](http://arxiv.org/abs/2612.43888v1)|null|
+|**2026-12-27**|**PanoGS-SLAM: Globally Consistent 3D Gaussian SLAM for Panoramic Streams**|Boyang Lan et.al.|[2612.43588v1](http://arxiv.org/abs/2612.43588v1)|null|
+|**2026-12-27**|**Auto-6DPose: Zero-Shot Object Pose Estimation across Views and Modalities**|Shouzhi Zhao et.al.|[2612.43193v1](http://arxiv.org/abs/2612.43193v1)|null|
+|**2026-12-25**|**Benchmarking and Bridging Cross-Platform Shifts in mmWave Human Radar Pose Estimation**|Haobo Wang et.al.|[2612.42022v1](http://arxiv.org/abs/2612.42022v1)|null|
+|**2026-12-25**|**MotionV2R: LLM-Assisted Clinical Report Generation from Functional Assessment Videos for Patients with Multiple Sclerosis**|Mingrui Ma et.al.|[2612.41711v1](http://arxiv.org/abs/2612.41711v1)|null|
+|**2026-12-25**|**ActMVS++: Online Monocular Active Reconstruction with Accurate Pose Estimation and Hierarchical Planning**|Yixuan Han et.al.|[2612.41688v1](http://arxiv.org/abs/2612.41688v1)|null|
 |**2026-12-24**|**HyViGS-SLAM: Hybrid Gaussian Splatting SLAM with Classical Visual-Inertial Estimation and Geometric Foundation Model**|Junxiang Pang et.al.|[2612.41122v1](http://arxiv.org/abs/2612.41122v1)|null|
 |**2026-12-24**|**AdaFF-SLAM: Dense Monocular SLAM with Adaptive Feed-forward Mapping**|Lipu Zhou et.al.|[2612.41073v1](http://arxiv.org/abs/2612.41073v1)|null|
 |**2026-12-24**|**SIFT-4D: Learning Selective Transfer for Feed-forward 4D Reconstruction and Tracking in Real-world Videos**|Xunzhi Zheng et.al.|[2612.40950v1](http://arxiv.org/abs/2612.40950v1)|null|
@@ -4294,6 +4301,16 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-28**|**SurgMotion-V2: A Video-Native Paradigm for Hour-Scale Multimodal Surgical Video Understanding**|Jinlin Wu et.al.|[2612.44131v1](http://arxiv.org/abs/2612.44131v1)|null|
+|**2026-12-28**|**PATROL-VL: Dual-Rate Surveillance Video Inspection and Stateless Explicit-Window Question Answering via Drift-Free Anchored Motion Potentials**|Yaoyuan Yan et.al.|[2612.44094v1](http://arxiv.org/abs/2612.44094v1)|null|
+|**2026-12-27**|**Material-Informed Spectral Adaptation of a Vessel Foundation Model for In Vivo Whole-Brain Cerebrovascular Segmentation in Photon-Counting Micro-CT**|Siyi Huang et.al.|[2612.43883v1](http://arxiv.org/abs/2612.43883v1)|null|
+|**2026-12-27**|**Beyond Complex Agents: A Simple Premise Check for Hallucination-Aware VQA**|Michael Diskin et.al.|[2612.43800v1](http://arxiv.org/abs/2612.43800v1)|null|
+|**2026-12-27**|**GOLD: Gravity-Free, Orientation-Invariant LiDAR Place Recognition with Utonia-Distilled Features**|Simone Ferrari et.al.|[2612.43654v1](http://arxiv.org/abs/2612.43654v1)|null|
+|**2026-12-27**|**0-CLIP: Training-free Anomaly Detection Hidden in CLIP's Projection**|Chenxu Wu et.al.|[2612.43603v1](http://arxiv.org/abs/2612.43603v1)|null|
+|**2026-12-27**|**Decision Models in Web Crawling: A Case Study on Low-Resource Languages**|Michael Dinzinger et.al.|[2612.43458v1](http://arxiv.org/abs/2612.43458v1)|null|
+|**2026-12-27**|**Feedback-Aware Task Grounding for Embodied Robots under Incomplete Human Guidance**|Yiwei Liu et.al.|[2612.43354v1](http://arxiv.org/abs/2612.43354v1)|null|
+|**2026-12-27**|**SLA-UCB: Retargetable LLM Routing Under Request-Level Outcome Constraints**|Song Lai et.al.|[2612.43348v1](http://arxiv.org/abs/2612.43348v1)|null|
+|**2026-12-27**|**W3C: Learning Who-What-When Coordination for Heuristic Lifelong Multi-Agent Path Finding in Warehouse Automation**|Yang Shen et.al.|[2612.43337v1](http://arxiv.org/abs/2612.43337v1)|null|
 |**2026-12-24**|**RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents**|Zhexuan Xu et.al.|[2612.41437v1](http://arxiv.org/abs/2612.41437v1)|null|
 |**2026-12-24**|**ProDigi: Towards Generalized Dexterous Manipulation with Agentic Policies**|Sooyoung Kim et.al.|[2612.41434v1](http://arxiv.org/abs/2612.41434v1)|null|
 |**2026-12-24**|**At the Edge of Medical Understanding: Benchmark for Prediction and Insight Generation on Anomalous Cases**|Mika Littor et.al.|[2612.41423v1](http://arxiv.org/abs/2612.41423v1)|null|

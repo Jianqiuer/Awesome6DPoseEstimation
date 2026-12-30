@@ -1,4 +1,4 @@
-## Updated on 2026.12.29
+## Updated on 2026.12.30
 <details>
   <summary>Table of Contents</summary>
   <ol>
@@ -13,7 +13,9 @@
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
-|**2026-12-28**|**SuperVISOR: Visibility-Masked Pose-Heatmap Pretraining for Isolated ASL Recognition**|Wiktor Barańczyk et.al.|[2612.45140v1](http://arxiv.org/abs/2612.45140v1)|null|
+|**2026-12-29**|**CharmHand: Camera-Space Hand Reconstruction via Anatomical Region Modeling**|Xin Zhao et.al.|[2612.46540v1](http://arxiv.org/abs/2612.46540v1)|null|
+|**2026-12-29**|**HandVista: Scaling and Diversifying 3D Hand Pose Data through Rendering-Conditioned Image Generation**|Jinglei Zhang et.al.|[2612.46295v1](http://arxiv.org/abs/2612.46295v1)|null|
+|**2026-12-29**|**SuperVISOR: Visibility-Masked Pose-Heatmap Pretraining for Isolated ASL Recognition**|Wiktor Barańczyk et.al.|[2612.45140v2](http://arxiv.org/abs/2612.45140v2)|null|
 |**2026-12-28**|**GOOD-LO: Geometry-Guided On-Demand Doppler Fusion for Robust FMCW LiDAR Odometry**|Xiaofeng Gao et.al.|[2612.44702v1](http://arxiv.org/abs/2612.44702v1)|null|
 |**2026-12-28**|**PETTS-55K: A Fine-Grained Elite-Gameplay Dataset and Anticipation Framework Towards Professional-Level Robot Table Tennis**|Naoya Takahashi et.al.|[2612.44575v1](http://arxiv.org/abs/2612.44575v1)|null|
 |**2026-12-28**|**Uncertainty-Aware Learning-Based Model Predictive Control for Field Robot Path Following on Snow and Ice**|Ilyas Dawoodjee et.al.|[2612.44045v1](http://arxiv.org/abs/2612.44045v1)|null|
@@ -3622,7 +3624,7 @@
 |**2022-12-11**|**Context-aware 6D Pose Estimation of Known Objects using RGB-D data**|Ankit Kumar et.al.|[2212.05560v1](http://arxiv.org/abs/2212.05560v1)|null|
 |**2023-01-30**|**Category-Level 6D Object Pose Estimation with Flexible Vector-Based Rotation Representation**|Wei Chen et.al.|[2212.04632v2](http://arxiv.org/abs/2212.04632v2)|null|
 
-<p align=right>(<a href=#Updated-on-20261229>back to top</a>)</p>
+<p align=right>(<a href=#Updated-on-20261230>back to top</a>)</p>
 
 ## Point Cloud Registration
 
@@ -4016,7 +4018,7 @@
 |**2023-02-25**|**Accurate Gaussian Process Distance Fields with applications to Echolocation and Mapping**|Cedric Le Gentil et.al.|[2302.13005v1](http://arxiv.org/abs/2302.13005v1)|null|
 |**2023-02-14**|**Point Cloud Registration for LiDAR and Photogrammetric Data: a Critical Synthesis and Performance Analysis on Classic and Deep Learning Algorithms**|Ningli Xu et.al.|[2302.07184v1](http://arxiv.org/abs/2302.07184v1)|**[link](https://github.com/gdaosu/awesome-pointcloudregistration)**|
 
-<p align=right>(<a href=#Updated-on-20261229>back to top</a>)</p>
+<p align=right>(<a href=#Updated-on-20261230>back to top</a>)</p>
 
 ## Point Cloud Segmentation
 
@@ -4310,12 +4312,22 @@
 |**2023-06-02**|**Transformer-Based Visual Segmentation: A Survey**|Xiangtai Li et.al.|[2304.09854v2](http://arxiv.org/abs/2304.09854v2)|**[link](https://github.com/lxtgh/awesome-segmentation-with-transformer)**|
 |**2023-04-11**|**Feature-assisted interactive geometry reconstruction in 3D point clouds using incremental region growing**|Attila Szabo et.al.|[2304.05109v1](http://arxiv.org/abs/2304.05109v1)|null|
 
-<p align=right>(<a href=#Updated-on-20261229>back to top</a>)</p>
+<p align=right>(<a href=#Updated-on-20261230>back to top</a>)</p>
 
 ## Zero-shot
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-29**|**WoRV-0: Native Robot Control with Memory and Reasoning from Simulated Demonstrations**|Suhwan Choi et.al.|[2612.47164v1](http://arxiv.org/abs/2612.47164v1)|null|
+|**2026-12-29**|**Synthetic Corpus Callosum: Generative Affine Relays Beyond Plato's Key and the Rank of the World Conjecture**|Zida Liang et.al.|[2612.47086v1](http://arxiv.org/abs/2612.47086v1)|null|
+|**2026-12-29**|**Mackey-SE(3)-RoPE: A Unitary Geometric Encoding for 3D Attention**|Heyun Zhang et.al.|[2612.46967v1](http://arxiv.org/abs/2612.46967v1)|null|
+|**2026-12-29**|**RoboX: Scaffolding End-to-End Training for Robot Manipulation Agents**|Zixing Lei et.al.|[2612.46910v1](http://arxiv.org/abs/2612.46910v1)|null|
+|**2026-12-29**|**TopoBound: From Pixel Proximity to Path Topology for Vision-Language Reasoning on Dense Maps**|Yixuan Wang et.al.|[2612.46826v1](http://arxiv.org/abs/2612.46826v1)|null|
+|**2026-12-29**|**Long-Context Adaptation and Test-Time Self-Training for ASR on Dysarthric Speech**|Robert Flynn et.al.|[2612.46818v1](http://arxiv.org/abs/2612.46818v1)|null|
+|**2026-12-29**|**Reading Behavior from Frozen Video Tokens via Structured Slot Readouts**|Yiwen Zhu et.al.|[2612.46810v1](http://arxiv.org/abs/2612.46810v1)|null|
+|**2026-12-29**|**Keep What You Know, Fix As You Go: Evolving Vision-Language-Action Models Beyond Demonstrations**|Mingxi Jiang et.al.|[2612.46774v1](http://arxiv.org/abs/2612.46774v1)|null|
+|**2026-12-29**|**FasterOmni: Training-Free Codec-Aware and Pipeline-Accelerated Inference for Omnimodal Video Reasoning**|Haodong Zhang et.al.|[2612.46762v1](http://arxiv.org/abs/2612.46762v1)|null|
+|**2026-12-29**|**Interpretable and Efficient Equivariant State Representations for Locomotion Policies**|Evelyn D'Elia et.al.|[2612.46728v1](http://arxiv.org/abs/2612.46728v1)|null|
 |**2026-12-28**|**MimicDuo: Co-Designed Differentiable Physics and Policy Learning for General Humanoid Motion Tracking in Minutes**|Yufei Jia et.al.|[2612.45358v1](http://arxiv.org/abs/2612.45358v1)|null|
 |**2026-12-28**|**$η_0$ -RL Towards General Embodied Intelligence**| OpenETA Team et.al.|[2612.45317v1](http://arxiv.org/abs/2612.45317v1)|null|
 |**2026-12-28**|**SinhalaLM: A Compute-Efficient Language Model Trained from Scratch for Sinhala**|Chamara Vishwajith et.al.|[2612.45263v1](http://arxiv.org/abs/2612.45263v1)|null|
@@ -13157,5 +13169,5 @@
 |**2023-07-03**|**Segment Anything Meets Point Tracking**|Frano Rajič et.al.|[2307.01197v1](http://arxiv.org/abs/2307.01197v1)|**[link](https://github.com/syscv/sam-pt)**|
 |**2023-07-03**|**Iterative Zero-Shot LLM Prompting for Knowledge Graph Construction**|Salvatore Carta et.al.|[2307.01128v1](http://arxiv.org/abs/2307.01128v1)|null|
 
-<p align=right>(<a href=#Updated-on-20261229>back to top</a>)</p>
+<p align=right>(<a href=#Updated-on-20261230>back to top</a>)</p>
 

@@ -1,4 +1,4 @@
-## Updated on 2026.12.30
+## Updated on 2026.12.31
 <details>
   <summary>Table of Contents</summary>
   <ol>
@@ -13,7 +13,12 @@
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
-|**2026-12-29**|**CharmHand: Camera-Space Hand Reconstruction via Anatomical Region Modeling**|Xin Zhao et.al.|[2612.46540v1](http://arxiv.org/abs/2612.46540v1)|null|
+|**2026-12-30**|**VGGSaT: Learning Pose and Geometry in Orbit**|Yongzhao Sun et.al.|[2612.48477v1](http://arxiv.org/abs/2612.48477v1)|null|
+|**2026-12-30**|**Self-Localization and Relative Obstacle Pose Estimation During Underwater Supermaneuvers**|Chuanjing Hu et.al.|[2612.48138v1](http://arxiv.org/abs/2612.48138v1)|null|
+|**2026-12-30**|**ByteHand: How Many Bytes Do We Need for 2D Hand Pose Estimation?**|Daniel Sungho Jung et.al.|[2612.47693v1](http://arxiv.org/abs/2612.47693v1)|null|
+|**2026-12-30**|**What Honest Evaluation Changes in Few-View Gaussian Splatting: Poses, Protocols and Geometry**|Kunal Chavan et.al.|[2612.47553v1](http://arxiv.org/abs/2612.47553v1)|null|
+|**2026-12-30**|**Metric6D: Zero-Shot 3D Object Perception via Hierarchical Hypothesis Reasoning**|Yang Liu et.al.|[2612.47547v1](http://arxiv.org/abs/2612.47547v1)|null|
+|**2026-12-30**|**CharmHand: Camera-Space Hand Reconstruction via Anatomical Region Modeling**|Xin Zhao et.al.|[2612.46540v2](http://arxiv.org/abs/2612.46540v2)|null|
 |**2026-12-29**|**HandVista: Scaling and Diversifying 3D Hand Pose Data through Rendering-Conditioned Image Generation**|Jinglei Zhang et.al.|[2612.46295v1](http://arxiv.org/abs/2612.46295v1)|null|
 |**2026-12-29**|**SuperVISOR: Visibility-Masked Pose-Heatmap Pretraining for Isolated ASL Recognition**|Wiktor Barańczyk et.al.|[2612.45140v2](http://arxiv.org/abs/2612.45140v2)|null|
 |**2026-12-28**|**GOOD-LO: Geometry-Guided On-Demand Doppler Fusion for Robust FMCW LiDAR Odometry**|Xiaofeng Gao et.al.|[2612.44702v1](http://arxiv.org/abs/2612.44702v1)|null|
@@ -3624,7 +3629,7 @@
 |**2022-12-11**|**Context-aware 6D Pose Estimation of Known Objects using RGB-D data**|Ankit Kumar et.al.|[2212.05560v1](http://arxiv.org/abs/2212.05560v1)|null|
 |**2023-01-30**|**Category-Level 6D Object Pose Estimation with Flexible Vector-Based Rotation Representation**|Wei Chen et.al.|[2212.04632v2](http://arxiv.org/abs/2212.04632v2)|null|
 
-<p align=right>(<a href=#Updated-on-20261230>back to top</a>)</p>
+<p align=right>(<a href=#Updated-on-20261231>back to top</a>)</p>
 
 ## Point Cloud Registration
 
@@ -4018,7 +4023,7 @@
 |**2023-02-25**|**Accurate Gaussian Process Distance Fields with applications to Echolocation and Mapping**|Cedric Le Gentil et.al.|[2302.13005v1](http://arxiv.org/abs/2302.13005v1)|null|
 |**2023-02-14**|**Point Cloud Registration for LiDAR and Photogrammetric Data: a Critical Synthesis and Performance Analysis on Classic and Deep Learning Algorithms**|Ningli Xu et.al.|[2302.07184v1](http://arxiv.org/abs/2302.07184v1)|**[link](https://github.com/gdaosu/awesome-pointcloudregistration)**|
 
-<p align=right>(<a href=#Updated-on-20261230>back to top</a>)</p>
+<p align=right>(<a href=#Updated-on-20261231>back to top</a>)</p>
 
 ## Point Cloud Segmentation
 
@@ -4312,12 +4317,22 @@
 |**2023-06-02**|**Transformer-Based Visual Segmentation: A Survey**|Xiangtai Li et.al.|[2304.09854v2](http://arxiv.org/abs/2304.09854v2)|**[link](https://github.com/lxtgh/awesome-segmentation-with-transformer)**|
 |**2023-04-11**|**Feature-assisted interactive geometry reconstruction in 3D point clouds using incremental region growing**|Attila Szabo et.al.|[2304.05109v1](http://arxiv.org/abs/2304.05109v1)|null|
 
-<p align=right>(<a href=#Updated-on-20261230>back to top</a>)</p>
+<p align=right>(<a href=#Updated-on-20261231>back to top</a>)</p>
 
 ## Zero-shot
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-30**|**Towards Generalizable and Explainable End-to-End Sensor Self-Calibration for Safer Vehicle Perception**|Arya Rachman et.al.|[2612.49116v1](http://arxiv.org/abs/2612.49116v1)|null|
+|**2026-12-30**|**StreamSearch:What to Search and When to Answer in Streaming Video**|Fang Liu et.al.|[2612.49018v1](http://arxiv.org/abs/2612.49018v1)|null|
+|**2026-12-30**|**Automated Pre-Inspection of Building Energy Efficiency from Street-View Imagery**|Yuandong Pan et.al.|[2612.48949v1](http://arxiv.org/abs/2612.48949v1)|null|
+|**2026-12-30**|**ArtEmotion-28: A 28-Language Benchmark for Culture-Dependent Emotion in Vision and Language**|Ibrahim Said Ahmad et.al.|[2612.48866v1](http://arxiv.org/abs/2612.48866v1)|null|
+|**2026-12-30**|**CoSplat: Complementary Surface Geometry Learning for Generalizable Surface Reconstruction**|Fance Wei et.al.|[2612.48844v1](http://arxiv.org/abs/2612.48844v1)|null|
+|**2026-12-30**|**Dual-Sim: Interlocked Physical-Generative World Simulator for Robotic Manipulation**|Chen Gao et.al.|[2612.48815v1](http://arxiv.org/abs/2612.48815v1)|null|
+|**2026-12-30**|**Language or Register? Disentangling Failures of LLM Toxicity Moderation in Tamil**|Mohana Ramnath et.al.|[2612.48804v1](http://arxiv.org/abs/2612.48804v1)|null|
+|**2026-12-30**|**LoopEdit: Breaking Reasoning Loop Attractors via Single-Token Weight Editing**|Qihong Lin et.al.|[2612.48787v1](http://arxiv.org/abs/2612.48787v1)|null|
+|**2026-12-30**|**VisionCoder: Reinforcing Physical Understanding by Reconstructing the World as Executable Code**|Hongcheng Gao et.al.|[2612.48731v1](http://arxiv.org/abs/2612.48731v1)|null|
+|**2026-12-30**|**VGGSaT: Learning Pose and Geometry in Orbit**|Yongzhao Sun et.al.|[2612.48477v1](http://arxiv.org/abs/2612.48477v1)|null|
 |**2026-12-29**|**WoRV-0: Native Robot Control with Memory and Reasoning from Simulated Demonstrations**|Suhwan Choi et.al.|[2612.47164v1](http://arxiv.org/abs/2612.47164v1)|null|
 |**2026-12-29**|**Synthetic Corpus Callosum: Generative Affine Relays Beyond Plato's Key and the Rank of the World Conjecture**|Zida Liang et.al.|[2612.47086v1](http://arxiv.org/abs/2612.47086v1)|null|
 |**2026-12-29**|**Mackey-SE(3)-RoPE: A Unitary Geometric Encoding for 3D Attention**|Heyun Zhang et.al.|[2612.46967v1](http://arxiv.org/abs/2612.46967v1)|null|
@@ -13169,5 +13184,5 @@
 |**2023-07-03**|**Segment Anything Meets Point Tracking**|Frano Rajič et.al.|[2307.01197v1](http://arxiv.org/abs/2307.01197v1)|**[link](https://github.com/syscv/sam-pt)**|
 |**2023-07-03**|**Iterative Zero-Shot LLM Prompting for Knowledge Graph Construction**|Salvatore Carta et.al.|[2307.01128v1](http://arxiv.org/abs/2307.01128v1)|null|
 
-<p align=right>(<a href=#Updated-on-20261230>back to top</a>)</p>
+<p align=right>(<a href=#Updated-on-20261231>back to top</a>)</p>
 

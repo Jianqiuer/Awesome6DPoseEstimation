@@ -2,12 +2,17 @@
 layout: default
 ---
 
-## Updated on 2026.12.30
+## Updated on 2026.12.31
 ## 6D Pose
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
-|**2026-12-29**|**CharmHand: Camera-Space Hand Reconstruction via Anatomical Region Modeling**|Xin Zhao et.al.|[2612.46540v1](http://arxiv.org/abs/2612.46540v1)|null|
+|**2026-12-30**|**VGGSaT: Learning Pose and Geometry in Orbit**|Yongzhao Sun et.al.|[2612.48477v1](http://arxiv.org/abs/2612.48477v1)|null|
+|**2026-12-30**|**Self-Localization and Relative Obstacle Pose Estimation During Underwater Supermaneuvers**|Chuanjing Hu et.al.|[2612.48138v1](http://arxiv.org/abs/2612.48138v1)|null|
+|**2026-12-30**|**ByteHand: How Many Bytes Do We Need for 2D Hand Pose Estimation?**|Daniel Sungho Jung et.al.|[2612.47693v1](http://arxiv.org/abs/2612.47693v1)|null|
+|**2026-12-30**|**What Honest Evaluation Changes in Few-View Gaussian Splatting: Poses, Protocols and Geometry**|Kunal Chavan et.al.|[2612.47553v1](http://arxiv.org/abs/2612.47553v1)|null|
+|**2026-12-30**|**Metric6D: Zero-Shot 3D Object Perception via Hierarchical Hypothesis Reasoning**|Yang Liu et.al.|[2612.47547v1](http://arxiv.org/abs/2612.47547v1)|null|
+|**2026-12-30**|**CharmHand: Camera-Space Hand Reconstruction via Anatomical Region Modeling**|Xin Zhao et.al.|[2612.46540v2](http://arxiv.org/abs/2612.46540v2)|null|
 |**2026-12-29**|**HandVista: Scaling and Diversifying 3D Hand Pose Data through Rendering-Conditioned Image Generation**|Jinglei Zhang et.al.|[2612.46295v1](http://arxiv.org/abs/2612.46295v1)|null|
 |**2026-12-29**|**SuperVISOR: Visibility-Masked Pose-Heatmap Pretraining for Isolated ASL Recognition**|Wiktor Barańczyk et.al.|[2612.45140v2](http://arxiv.org/abs/2612.45140v2)|null|
 |**2026-12-28**|**GOOD-LO: Geometry-Guided On-Demand Doppler Fusion for Robust FMCW LiDAR Odometry**|Xiaofeng Gao et.al.|[2612.44702v1](http://arxiv.org/abs/2612.44702v1)|null|
@@ -4306,6 +4311,16 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-30**|**Towards Generalizable and Explainable End-to-End Sensor Self-Calibration for Safer Vehicle Perception**|Arya Rachman et.al.|[2612.49116v1](http://arxiv.org/abs/2612.49116v1)|null|
+|**2026-12-30**|**StreamSearch:What to Search and When to Answer in Streaming Video**|Fang Liu et.al.|[2612.49018v1](http://arxiv.org/abs/2612.49018v1)|null|
+|**2026-12-30**|**Automated Pre-Inspection of Building Energy Efficiency from Street-View Imagery**|Yuandong Pan et.al.|[2612.48949v1](http://arxiv.org/abs/2612.48949v1)|null|
+|**2026-12-30**|**ArtEmotion-28: A 28-Language Benchmark for Culture-Dependent Emotion in Vision and Language**|Ibrahim Said Ahmad et.al.|[2612.48866v1](http://arxiv.org/abs/2612.48866v1)|null|
+|**2026-12-30**|**CoSplat: Complementary Surface Geometry Learning for Generalizable Surface Reconstruction**|Fance Wei et.al.|[2612.48844v1](http://arxiv.org/abs/2612.48844v1)|null|
+|**2026-12-30**|**Dual-Sim: Interlocked Physical-Generative World Simulator for Robotic Manipulation**|Chen Gao et.al.|[2612.48815v1](http://arxiv.org/abs/2612.48815v1)|null|
+|**2026-12-30**|**Language or Register? Disentangling Failures of LLM Toxicity Moderation in Tamil**|Mohana Ramnath et.al.|[2612.48804v1](http://arxiv.org/abs/2612.48804v1)|null|
+|**2026-12-30**|**LoopEdit: Breaking Reasoning Loop Attractors via Single-Token Weight Editing**|Qihong Lin et.al.|[2612.48787v1](http://arxiv.org/abs/2612.48787v1)|null|
+|**2026-12-30**|**VisionCoder: Reinforcing Physical Understanding by Reconstructing the World as Executable Code**|Hongcheng Gao et.al.|[2612.48731v1](http://arxiv.org/abs/2612.48731v1)|null|
+|**2026-12-30**|**VGGSaT: Learning Pose and Geometry in Orbit**|Yongzhao Sun et.al.|[2612.48477v1](http://arxiv.org/abs/2612.48477v1)|null|
 |**2026-12-29**|**WoRV-0: Native Robot Control with Memory and Reasoning from Simulated Demonstrations**|Suhwan Choi et.al.|[2612.47164v1](http://arxiv.org/abs/2612.47164v1)|null|
 |**2026-12-29**|**Synthetic Corpus Callosum: Generative Affine Relays Beyond Plato's Key and the Rank of the World Conjecture**|Zida Liang et.al.|[2612.47086v1](http://arxiv.org/abs/2612.47086v1)|null|
 |**2026-12-29**|**Mackey-SE(3)-RoPE: A Unitary Geometric Encoding for 3D Attention**|Heyun Zhang et.al.|[2612.46967v1](http://arxiv.org/abs/2612.46967v1)|null|
